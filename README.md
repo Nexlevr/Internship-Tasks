@@ -1,4 +1,4 @@
-<p align="center"><img src="nexlevr-symbol.png" width="116" alt="NexLevr"></p>
+<p align="center"><img src="assets/nexlevr-symbol.png" width="116" alt="NexLevr"></p>
 
 <h1 align="center">NexLevr Internship Tasks</h1>
 
