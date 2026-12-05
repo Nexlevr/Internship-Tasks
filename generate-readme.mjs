@@ -1,19 +1,23 @@
-// Node 24+. Run: node generate-readme.mjs /path/to/approved/definitions README.md
-// Optional third argument: directory of saved public difficulty pages (slug_level).
+// Node.js 24+. Generate into a new directory, then copy the result to the catalogue repository.
+// node generate-readme.mjs /path/to/approved/definitions ./catalogue [saved-page-directory]
 import assert from 'node:assert/strict';
-import {readFile, writeFile} from 'node:fs/promises';
-import {resolve, join} from 'node:path';
-import {pathToFileURL} from 'node:url';
+import {mkdir, readFile, writeFile, copyFile, readdir} from 'node:fs/promises';
+import {resolve, join, dirname} from 'node:path';
+import {pathToFileURL, fileURLToPath} from 'node:url';
 
-const [source, output = 'README.md', cache] = process.argv.slice(2);
-assert(source, 'Supply the trusted directory containing domains.ts and trackData.ts');
-const load = file => import(pathToFileURL(resolve(source, file)).href);
+const [source, destination, cache] = process.argv.slice(2);
+assert(source && destination, 'Supply the definitions directory and a new or empty output directory');
+const out = resolve(destination);
+const load = name => import(pathToFileURL(resolve(source, name)).href);
 const {domains, domainCategories} = await load('domains.ts');
-const {TRACK_IDS, TRACKS} = await load('trackData.ts');
-const levels = TRACK_IDS.filter(id => id !== 'resources');
-const toc = [], sections = [], ids = new Set(), missions = new Set();
-let count = 0;
-
+const {TRACKS, TRACK_IDS} = await load('trackData.ts');
+// trackParams.ts also configures resource-only pages. Mirror its task-bearing level selection.
+const levels = TRACK_IDS.filter(level => level !== 'resources');
+const files = new Map();
+const missions = new Set();
+const domainFolders = new Set();
+const taskFolders = new Set();
+const root = ['# NexLevr Internship Tasks'];
 async function publicCards(slug, level) {
   let html;
   if (cache) html = await readFile(join(cache, slug + '_' + level), 'utf8');
@@ -31,78 +35,91 @@ async function publicCards(slug, level) {
   }));
 }
 
-function heading(depth, id, text) {
-  assert(!ids.has(id), 'Duplicate section ' + id);
-  ids.add(id);
-  return '<a id="' + id + '"></a>\n\n' + '#'.repeat(depth) + ' ' + text;
+function add(path, paragraphs) {
+  assert(!files.has(path), 'File collision: ' + path);
+  files.set(path, paragraphs.join('\n\n') + '\n');
 }
-function listText(value) {
-  assert.equal(typeof value, 'string');
-  assert(value.trim());
-  return value;
+
+function taskSlug(title) {
+  return title.normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '')
+    .replace(/[^a-zA-Z0-9]+/g, ' ').trim().split(/ +/)
+    .map(word => word[0].toUpperCase() + word.slice(1)).join('-');
 }
 
 for (const category of domainCategories) {
-  const roles = domains.filter(d => d.category === category.id);
-  assert(roles.length);
-  toc.push('- [' + category.name + '](#cat-' + category.id + ')');
-  sections.push(heading(2, 'cat-' + category.id, category.name));
-  for (const role of roles) {
+  root.push('## ' + category.name);
+  const rows = ['| Domain | Tasks | Difficulty |', '| --- | ---: | --- |'];
+  for (const domain of domains.filter(domain => domain.category === category.id)) {
+    const folder = domain.name.replace(/ /g, '-');
+    assert(/^[\w&-]+$/.test(folder) && !domainFolders.has(folder), 'Invalid or repeated folder: ' + folder);
+    domainFolders.add(folder);
+    const domainIndex = ['# ' + domain.name, '[All domains](../README.md)'];
+    const navigation = [];
     let number = 0;
-    const links = [];
-    sections.push(heading(3, 'role-' + role.slug, role.name));
     for (const level of levels) {
-      const tasks = role.tasks?.[level] ?? [];
+      const tasks = domain.tasks?.[level] ?? [];
       if (!tasks.length) continue;
-      const id = role.slug + '-' + level;
       const label = TRACKS[level].label;
-      links.push('[' + label + '](#' + id + ')');
-      sections.push(heading(4, id, label));
-      const cards = await publicCards(role.slug, level);
-      assert.equal(cards.length, tasks.length, id + ' card count');
+      const levelPath = folder + '/' + label;
+      taskFolders.add(levelPath);
+      navigation.push('[' + label + '](' + levelPath + '/)');
+      const cards = await publicCards(domain.slug, level);
+      assert.equal(cards.length, tasks.length, levelPath);
+      const entries = [];
       for (const [index, task] of tasks.entries()) {
         const card = cards[index];
         assert.equal(card.number, index + 1);
-        const title = typeof task === 'string' ? 'Quest ' + card.number : listText(task.title);
-        const mission = listText(typeof task === 'string' ? task : task.details);
-        const key = [role.slug, level, mission].join('|');
-        assert(!missions.has(key), 'Duplicate task within ' + id);
-        missions.add(key);
-        assert(card.text.includes(title), id + ' title: ' + title);
+        const detailed = typeof task !== 'string';
+        const title = detailed ? task.title : 'Quest ' + card.number;
+        const mission = detailed ? task.details : task;
         const xp = card.text.match(/\+(\d+) XP/);
-        assert(xp, id + ' XP missing');
-        sections.push('##### Task ' + (++number) + ' — ' + title);
-        if (typeof task !== 'string') {
+        assert(xp && card.text.includes(title), levelPath + ' card mismatch');
+        assert(mission && !missions.has(mission), 'Missing or repeated instruction: ' + title);
+        missions.add(mission);
+        const ordinal = String(++number).padStart(2, '0');
+        // Plain-text quests have no separate title. Use their opening words for the filename only.
+        const basename = detailed ? title : mission.split(/\s+/).slice(0, 8).join(' ');
+        const name = 'Task-' + ordinal + '-' + taskSlug(basename) + '.md';
+        const body = ['# ' + title, '[Domain index](../README.md) · ' + label + ' · Task ' + ordinal];
+        if (detailed) {
           assert.deepEqual(Object.keys(task).sort(), ['details','done','outputs','summary','title']);
-          assert(card.text.includes(task.summary), id + ' description: ' + title);
-          sections.push(listText(task.summary));
+          assert(card.text.includes(task.summary), title);
+          body.push('## Description', task.summary);
         }
-        sections.push('**Your Mission**', mission);
-        if (typeof task !== 'string') {
-          sections.push('**Win Condition**', listText(task.done));
-          assert(Array.isArray(task.outputs));
-          sections.push('**Activity tags** · ' + task.outputs.map(listText).join(' · '));
-        }
+        body.push('## Your Mission', mission);
+        if (detailed) body.push('## Win Condition', task.done, '**Activity tags** · ' + task.outputs.join(' · '));
+        body.push('**XP** · ' + xp[1]);
         if (card.text.includes('Your mission')) {
-          assert(card.text.includes(mission), id + ' visible mission: ' + title);
-          if (typeof task !== 'string') assert(card.text.includes(task.done), id + ' visible win condition: ' + title);
+          assert(card.text.includes(mission), title);
+          if (detailed) assert(card.text.includes(task.done), title);
         }
-        sections.push('**XP** · ' + xp[1]);
-        ++count;
+        add(levelPath + '/' + name, body);
+        entries.push('- [Task ' + ordinal + ' — ' + title + '](' + label + '/' + name + ')');
       }
+      domainIndex.push('## ' + label, entries.join('\n'));
     }
-    toc.push('  - [' + role.name + '](#role-' + role.slug + ') · ' + links.join(' · '));
+    add(folder + '/README.md', domainIndex);
+    rows.push('| [' + domain.name + '](' + folder + '/) | ' + number + ' | ' + navigation.join(' · ') + ' |');
+  }
+  root.push(rows.join('\n'));
+}
+assert.equal(domainFolders.size, domains.length);
+assert.equal(missions.size, domains.flatMap(d => Object.values(d.tasks ?? {}).flat()).length);
+root.splice(1, 0, '**' + domainCategories.length + ' categories · ' + domains.length + ' domains · ' + missions.size + ' tasks**');
+add('README.md', root);
+
+// Check every relative Markdown link, including directory links used by GitHub.
+for (const [file, content] of files) {
+  for (const [,href] of content.matchAll(/\]\(([^)]+)\)/g)) {
+    const target = join(dirname(file), href).replaceAll('\\','/').replace(/\/$/,'');
+    assert(files.has(target) || domainFolders.has(target) || taskFolders.has(target), file + ' -> ' + href);
   }
 }
-const expected = domains.flatMap(d => Object.values(d.tasks ?? {}).flat());
-assert.equal(count, expected.length);
-const body = sections.join('\n\n');
-assert.equal((body.match(/^##### Task /gm) ?? []).length, count);
-for (const task of expected) {
-  for (const value of typeof task === 'string' ? [task] : [task.title, task.summary, task.details, task.done, ...task.outputs]) {
-    assert(body.includes(value), 'Source field absent from README');
-  }
+await mkdir(out, {recursive:true});
+assert.equal((await readdir(out)).length, 0, 'Choose an empty output directory');
+for (const [path, content] of files) {
+  await mkdir(dirname(join(out, path)), {recursive:true});
+  await writeFile(join(out, path), content);
 }
-const intro = '# NexLevr Internship Tasks\n\n' + domainCategories.length + ' categories · ' + domains.length + ' tracks · ' + count + ' tasks\n\n[Open the student task catalogue](https://www.nexlevr.app/tasks)';
-await writeFile(output, [intro, '## Contents', toc.join('\n'), body].join('\n\n') + '\n');
-console.log('Verified ' + count + ' tasks; wrote ' + output);
+await copyFile(fileURLToPath(import.meta.url), join(out, 'generate-readme.mjs'));
+console.log(domainCategories.length + ' categories, ' + domainFolders.size + ' domains, ' + taskFolders.size + ' difficulty folders, ' + missions.size + ' tasks');
