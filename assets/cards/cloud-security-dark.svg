@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="179" viewBox="0 0 240 179" role="img" aria-labelledby="label">
+<title id="label">Cloud Security — 8 Tasks · 3 Levels — Explore Domain</title>
+<!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
+<rect x="2.5" y="2.5" width="235" height="174" rx="13" fill="#191D24" stroke="#3B424B"/>
+<rect x="100" y="16" width="40" height="40" rx="12" fill="#FFE9E9"/>
+<g transform="translate(108 24)" fill="none" stroke="#DC0000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="17" r="3" />
+  <path d="M4.2 15.1A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.2" />
+  <path d="m15.7 18.4-.9-.3" />
+  <path d="m9.2 15.9-.9-.3" />
+  <path d="m10.6 20.7.3-.9" />
+  <path d="m13.1 14.2.3-.9" />
+  <path d="m13.6 20.7-.4-1" />
+  <path d="m10.8 14.3-.4-1" />
+  <path d="m8.3 18.6 1-.4" />
+  <path d="m14.7 15.8 1-.4" /></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+<text x="120" y="83" fill="#F5F5F4" font-size="17" font-weight="700">Cloud Security</text>
+<text x="120" y="117" fill="#B6BDC5" font-size="12.5">8 Tasks · 3 Levels</text>
+<path d="M19 133H221" stroke="#363D46"/>
+<text x="110" y="159" fill="#F5F5F4" font-size="13.5" font-weight="600">Explore Domain</text>
+</g><path d="M169 154h9m-4-4 4 4-4 4" fill="none" stroke="#F5F5F4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

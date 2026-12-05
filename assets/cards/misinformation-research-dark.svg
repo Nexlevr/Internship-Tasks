@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="179" viewBox="0 0 240 179" role="img" aria-labelledby="label">
+<title id="label">Misinformation Research — 8 Tasks · 3 Levels — Explore Domain</title>
+<!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
+<rect x="2.5" y="2.5" width="235" height="174" rx="13" fill="#191D24" stroke="#3B424B"/>
+<rect x="100" y="16" width="40" height="40" rx="12" fill="#FFE9E9"/>
+<g transform="translate(108 24)" fill="none" stroke="#DC0000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" />
+  <path d="M18 14h-8" />
+  <path d="M15 18h-5" />
+  <path d="M10 6h8v4h-8V6Z" /></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+<text x="120" y="73" fill="#F5F5F4" font-size="17" font-weight="700">Misinformation</text><text x="120" y="94" fill="#F5F5F4" font-size="17" font-weight="700">Research</text>
+<text x="120" y="117" fill="#B6BDC5" font-size="12.5">8 Tasks · 3 Levels</text>
+<path d="M19 133H221" stroke="#363D46"/>
+<text x="110" y="159" fill="#F5F5F4" font-size="13.5" font-weight="600">Explore Domain</text>
+</g><path d="M169 154h9m-4-4 4 4-4 4" fill="none" stroke="#F5F5F4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
