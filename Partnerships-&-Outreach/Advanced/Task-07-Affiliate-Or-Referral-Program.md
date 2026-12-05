@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Partnerships & Outreach](../README.md) &nbsp;›&nbsp; Advanced
+
 # Affiliate or referral program
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Tiers, rewards and onboarding.
 
@@ -12,8 +12,6 @@ Design an affiliate or referral program for a brand: tiers, rewards, onboarding,
 
 ## Win Condition
 
-A complete program design.
+> A complete program design.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

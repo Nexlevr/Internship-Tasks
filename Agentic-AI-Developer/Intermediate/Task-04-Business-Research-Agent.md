@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Business research agent
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Write a cited brief on any company.
 
@@ -12,8 +12,6 @@ Build a research agent that takes a business name, searches public sources, and 
 
 ## Win Condition
 
-An agent that produces a cited 1-page brief and flags unverified points.
+> An agent that produces a cited 1-page brief and flags unverified points.
 
-**Activity tags** · code · document
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `document`

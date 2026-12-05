@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Global Communications](../README.md) &nbsp;›&nbsp; Intermediate
+
 # International style guide
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Tone and wording rules for global content.
 
@@ -12,8 +12,6 @@ Create a mini style guide for Nexlevr's international content covering tone, ter
 
 ## Win Condition
 
-A style guide with words to avoid.
+> A style guide with words to avoid.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

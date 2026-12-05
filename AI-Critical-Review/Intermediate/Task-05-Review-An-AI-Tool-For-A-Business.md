@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Critical Review](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Review an AI tool for a business
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Would you recommend it to a client?
 
@@ -12,8 +12,6 @@ Pick an AI tool a small business might use (a chatbot builder, AI design tool or
 
 ## Win Condition
 
-A published review with a clear recommendation.
+> A published review with a clear recommendation.
 
-**Activity tags** · research · post
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `post`

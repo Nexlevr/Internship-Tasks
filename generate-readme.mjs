@@ -17,7 +17,20 @@ const files = new Map();
 const missions = new Set();
 const domainFolders = new Set();
 const taskFolders = new Set();
-const root = ['# NexLevr Internship Tasks'];
+const platform = 'https://www.nexlevr.app/tasks';
+const logo = 'nexlevr-symbol.png';
+const taskTotal = domains.flatMap(domain => Object.values(domain.tasks ?? {}).flat()).length;
+const badge = text => '<kbd>&nbsp;' + text + '&nbsp;</kbd>';
+const root = [
+  '<p align="center"><img src="' + logo + '" width="116" alt="NexLevr"></p>',
+  '<h1 align="center">NexLevr Internship Tasks</h1>',
+  '<p align="center">' + [
+    badge(domainCategories.length + ' Categories'), badge(domains.length + ' Domains'), badge(taskTotal + ' Tasks')
+  ].join(' &nbsp; ') + '</p>',
+  '<p align="center"><a href="' + platform + '"><strong>Open the official task platform ↗</strong></a></p>',
+  '## Browse by category',
+  domainCategories.map(category => '[' + category.name + '](#' + category.id + ')').join(' &nbsp;·&nbsp; ')
+];
 async function publicCards(slug, level) {
   let html;
   if (cache) html = await readFile(join(cache, slug + '_' + level), 'utf8');
@@ -47,13 +60,16 @@ function taskSlug(title) {
 }
 
 for (const category of domainCategories) {
-  root.push('## ' + category.name);
-  const rows = ['| Domain | Tasks | Difficulty |', '| --- | ---: | --- |'];
+  root.push('<a name="' + category.id + '"></a>', '## ' + category.name);
+  const rows = [];
   for (const domain of domains.filter(domain => domain.category === category.id)) {
     const folder = domain.name.replace(/ /g, '-');
     assert(/^[\w&-]+$/.test(folder) && !domainFolders.has(folder), 'Invalid or repeated folder: ' + folder);
     domainFolders.add(folder);
-    const domainIndex = ['# ' + domain.name, '[All domains](../README.md)'];
+    const total = Object.values(domain.tasks).flat().length;
+    const domainIndex = ['[Task catalogue](../README.md) &nbsp;›&nbsp; [' + category.name + '](../README.md#' + category.id + ')',
+      '# ' + domain.name, '**' + total + ' tasks** &nbsp;·&nbsp; ' +
+      levels.filter(id => domain.tasks[id]?.length).map(id => '[' + TRACKS[id].label + '](#' + id + ')').join(' · ')];
     const navigation = [];
     let number = 0;
     for (const level of levels) {
@@ -80,39 +96,46 @@ for (const category of domainCategories) {
         // Plain-text quests have no separate title. Use their opening words for the filename only.
         const basename = detailed ? title : mission.split(/\s+/).slice(0, 8).join(' ');
         const name = 'Task-' + ordinal + '-' + taskSlug(basename) + '.md';
-        const body = ['# ' + title, '[Domain index](../README.md) · ' + label + ' · Task ' + ordinal];
+        const body = ['[Task catalogue](../../README.md) &nbsp;›&nbsp; [' + domain.name + '](../README.md) &nbsp;›&nbsp; ' + label,
+          '# ' + title, '**Task ' + ordinal + '** &nbsp;·&nbsp; ' + badge(label) + ' &nbsp; ' + badge(xp[1] + ' XP')];
         if (detailed) {
           assert.deepEqual(Object.keys(task).sort(), ['details','done','outputs','summary','title']);
           assert(card.text.includes(task.summary), title);
-          body.push('## Description', task.summary);
+          body.push(task.summary);
         }
         body.push('## Your Mission', mission);
-        if (detailed) body.push('## Win Condition', task.done, '**Activity tags** · ' + task.outputs.join(' · '));
-        body.push('**XP** · ' + xp[1]);
+        if (detailed) body.push('## Win Condition', '> ' + task.done, '**Activity tags** &nbsp; ' + task.outputs.map(tag => '`' + tag + '`').join(' '));
         if (card.text.includes('Your mission')) {
           assert(card.text.includes(mission), title);
           if (detailed) assert(card.text.includes(task.done), title);
         }
         add(levelPath + '/' + name, body);
-        entries.push('- [Task ' + ordinal + ' — ' + title + '](' + label + '/' + name + ')');
+        entries.push('- `' + ordinal + '` &nbsp; [' + title + '](' + label + '/' + name + ')');
       }
       domainIndex.push('## ' + label, entries.join('\n'));
     }
     add(folder + '/README.md', domainIndex);
-    rows.push('| [' + domain.name + '](' + folder + '/) | ' + number + ' | ' + navigation.join(' · ') + ' |');
+    rows.push('**[' + domain.name + '](' + folder + '/)** &nbsp;·&nbsp; ' + number + ' tasks' + '\n<br><sub>' + navigation.join(' &nbsp;·&nbsp; ') + '</sub>');
   }
-  root.push(rows.join('\n'));
+  root.push(rows.join('\n\n'));
 }
 assert.equal(domainFolders.size, domains.length);
 assert.equal(missions.size, domains.flatMap(d => Object.values(d.tasks ?? {}).flat()).length);
-root.splice(1, 0, '**' + domainCategories.length + ' categories · ' + domains.length + ' domains · ' + missions.size + ' tasks**');
 add('README.md', root);
 
 // Check every relative Markdown link, including directory links used by GitHub.
 for (const [file, content] of files) {
-  for (const [,href] of content.matchAll(/\]\(([^)]+)\)/g)) {
-    const target = join(dirname(file), href).replaceAll('\\','/').replace(/\/$/,'');
-    assert(files.has(target) || domainFolders.has(target) || taskFolders.has(target), file + ' -> ' + href);
+  const links = content.matchAll(/\]\(([^)]+)\)|(?:href|src)="([^"]+)"/g);
+  for (const match of links) {
+    const href = match[1] ?? match[2];
+    if (href === platform) continue;
+    const [path, anchor] = href.split('#');
+    const target = path ? join(dirname(file), path).replaceAll('\\','/').replace(/\/$/,'') : file;
+    assert(files.has(target) || target === logo || domainFolders.has(target) || taskFolders.has(target), file + ' -> ' + href);
+    if (anchor) {
+      const doc = files.get(target) ?? '';
+      assert(doc.includes('<a name="' + anchor + '"></a>') || doc.split('\n').some(line => line.toLowerCase() === '## ' + anchor), href);
+    }
   }
 }
 await mkdir(out, {recursive:true});
@@ -121,5 +144,6 @@ for (const [path, content] of files) {
   await mkdir(dirname(join(out, path)), {recursive:true});
   await writeFile(join(out, path), content);
 }
+await copyFile(fileURLToPath(new URL(logo, import.meta.url)), join(out, logo));
 await copyFile(fileURLToPath(import.meta.url), join(out, 'generate-readme.mjs'));
 console.log(domainCategories.length + ' categories, ' + domainFolders.size + ' domains, ' + taskFolders.size + ' difficulty folders, ' + missions.size + ' tasks');

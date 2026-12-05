@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Behavioural Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # 5 nudges for a business
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Use the EAST framework.
 
@@ -12,8 +12,6 @@ Design 5 honest nudges for a business you choose using EAST (Easy, Attractive, S
 
 ## Win Condition
 
-5 nudges with the reasoning for each.
+> 5 nudges with the reasoning for each.
 
-**Activity tags** · design · document
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `document`

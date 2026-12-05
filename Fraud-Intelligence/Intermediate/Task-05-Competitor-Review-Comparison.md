@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Fraud Intelligence](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Competitor review comparison
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Who wins on customer experience?
 
@@ -12,8 +12,6 @@ Compare reviews of 3 competing businesses and find where each one wins and loses
 
 ## Win Condition
 
-A comparison with clear strengths and weaknesses for each.
+> A comparison with clear strengths and weaknesses for each.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

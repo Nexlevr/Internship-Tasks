@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Forensics](../README.md) &nbsp;›&nbsp; Advanced
+
 # Full website performance report
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A client-ready analytics report.
 
@@ -12,8 +12,6 @@ Write a full performance report for a website: traffic, sources, top content, co
 
 ## Win Condition
 
-A client-ready report with an action plan.
+> A client-ready report with an action plan.
 
-**Activity tags** · document · slides
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `slides`

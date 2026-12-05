@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Content & Storytelling](../README.md) &nbsp;›&nbsp; Beginner
+
 # Brand story blog post
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A 700-word origin story.
 
@@ -12,8 +12,6 @@ Write a 700-word blog post telling the story of a brand you choose: how it start
 
 ## Win Condition
 
-A finished, published-ready blog post.
+> A finished, published-ready blog post.
 
-**Activity tags** · document · post
-
-**XP** · 100
+**Activity tags** &nbsp; `document` `post`

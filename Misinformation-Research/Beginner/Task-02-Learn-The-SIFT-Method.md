@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Misinformation Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # Learn the SIFT method
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Four moves to check any story.
 
@@ -12,8 +12,6 @@ Learn the SIFT method (Stop, Investigate the source, Find better coverage, Trace
 
 ## Win Condition
 
-SIFT applied step by step to 3 claims.
+> SIFT applied step by step to 3 claims.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

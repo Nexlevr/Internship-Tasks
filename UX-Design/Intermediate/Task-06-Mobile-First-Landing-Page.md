@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Mobile-first landing page
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A landing page that converts on phones.
 
@@ -12,8 +12,6 @@ Design a mobile and desktop landing page for a product or service you choose, wi
 
 ## Win Condition
 
-Mobile and desktop layouts.
+> Mobile and desktop layouts.
 
-**Activity tags** · design
-
-**XP** · 200
+**Activity tags** &nbsp; `design`

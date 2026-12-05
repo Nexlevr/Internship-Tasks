@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Strategy & Operations](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Competitor analysis
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Compare 5 companies in Nexlevr's space.
 
@@ -12,8 +12,6 @@ Build a competitive analysis of 5 cybersecurity education or services companies,
 
 ## Win Condition
 
-An analysis with a SWOT for Nexlevr.
+> An analysis with a SWOT for Nexlevr.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

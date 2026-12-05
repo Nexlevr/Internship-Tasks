@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Data Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # Kaggle micro-courses
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Pandas and Data Visualization.
 
@@ -12,8 +12,6 @@ Complete Kaggle's free Pandas and Data Visualization micro-courses.
 
 ## Win Condition
 
-Both Kaggle certificates earned.
+> Both Kaggle certificates earned.
 
-**Activity tags** · code
-
-**XP** · 100
+**Activity tags** &nbsp; `code`

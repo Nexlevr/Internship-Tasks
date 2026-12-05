@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Adoption](../README.md) &nbsp;›&nbsp; Beginner
+
 # Fact-check the AI
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Review 5 AI answers about a brand you know.
 
@@ -12,8 +12,6 @@ Ask an AI tool 5 questions about a brand or business you know well (products, pr
 
 ## Win Condition
 
-A before/after post showing each answer, the issues marked, and the corrected version.
+> A before/after post showing each answer, the issues marked, and the corrected version.
 
-**Activity tags** · research · post
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `post`

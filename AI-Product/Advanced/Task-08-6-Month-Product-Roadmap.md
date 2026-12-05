@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Product](../README.md) &nbsp;›&nbsp; Advanced
+
 # 6-month product roadmap
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Plan and prioritise a Nexlevr product.
 
@@ -12,8 +12,6 @@ Create a 6-month roadmap for a Nexlevr product, with prioritisation scores and t
 
 ## Win Condition
 
-A roadmap with scores and reasons for every item.
+> A roadmap with scores and reasons for every item.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 300
+**Activity tags** &nbsp; `spreadsheet` `document`

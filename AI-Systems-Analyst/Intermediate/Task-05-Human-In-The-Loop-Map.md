@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Systems Analyst](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Human-in-the-loop map
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Mark where people must stay in an AI workflow.
 
@@ -12,8 +12,6 @@ Map an AI-assisted business workflow (for example, AI drafting social posts or r
 
 ## Win Condition
 
-A workflow map with human checkpoints marked and a reason for each.
+> A workflow map with human checkpoints marked and a reason for each.
 
-**Activity tags** · design · document
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `document`

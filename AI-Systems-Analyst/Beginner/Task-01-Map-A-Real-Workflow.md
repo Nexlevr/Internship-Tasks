@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Systems Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # Map a real workflow
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Show every person, tool and hand-off in one process.
 
@@ -12,8 +12,6 @@ Draw a process map of a familiar business workflow (an online order from click t
 
 ## Win Condition
 
-A clear process map of one workflow with all hand-offs labelled.
+> A clear process map of one workflow with all hand-offs labelled.
 
-**Activity tags** · design
-
-**XP** · 100
+**Activity tags** &nbsp; `design`

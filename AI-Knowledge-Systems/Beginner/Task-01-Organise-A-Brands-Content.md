@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Knowledge Systems](../README.md) &nbsp;›&nbsp; Beginner
+
 # Organise a brand's content
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Build a tagged library of 30 pieces.
 
@@ -12,8 +12,6 @@ Collect 30 pieces of content from one brand (blog posts, FAQs, product pages, so
 
 ## Win Condition
 
-A 30-row sheet with title, date, type and tags, plus your tagging scheme.
+> A 30-row sheet with title, date, type and tags, plus your tagging scheme.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet` `document`

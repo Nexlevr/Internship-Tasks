@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Knowledge Systems](../README.md) &nbsp;›&nbsp; Advanced
+
 # Knowledge assistant evaluation
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 30 gold questions to measure answers.
 
@@ -12,8 +12,6 @@ Create a 30-question test set with correct answers for your assistant. Measure r
 
 ## Win Condition
 
-A test set with scores and a report on what improved them.
+> A test set with scores and a report on what improved them.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 300
+**Activity tags** &nbsp; `spreadsheet` `document`

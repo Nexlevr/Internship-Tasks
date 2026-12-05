@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Red Team](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI quality across languages
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Does a chatbot work as well in other languages?
 
@@ -12,8 +12,6 @@ Test a chatbot in English and two other languages you know. Compare accuracy, to
 
 ## Win Condition
 
-A comparison across three languages, with examples.
+> A comparison across three languages, with examples.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Application Security](../README.md) &nbsp;›&nbsp; Beginner
+
 # 10 ways AI apps go wrong
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Real scenarios for business AI apps.
 
@@ -12,8 +12,6 @@ Write 10 realistic scenarios where an AI feature in a business app goes wrong (w
 
 ## Win Condition
 
-10 scenarios, each with a prevention idea.
+> 10 scenarios, each with a prevention idea.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

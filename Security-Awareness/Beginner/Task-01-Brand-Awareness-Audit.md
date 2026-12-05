@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Security Awareness](../README.md) &nbsp;›&nbsp; Beginner
+
 # Brand awareness audit
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 How well-known is a brand, and where?
 
@@ -12,8 +12,6 @@ Pick a small brand you like. Check how it shows up on Google, Instagram, LinkedI
 
 ## Win Condition
 
-A channel-by-channel visibility score and the 3 biggest gaps.
+> A channel-by-channel visibility score and the 3 biggest gaps.
 
-**Activity tags** · research · spreadsheet
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `spreadsheet`

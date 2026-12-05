@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI-Native Full Stack](../README.md) &nbsp;›&nbsp; Advanced
+
 # Nexlevr internal tool
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Submissions, reviews and progress per intern.
 
@@ -12,8 +12,6 @@ Design and ship a full Nexlevr internal tool (task submissions, reviews and prog
 
 ## Win Condition
 
-A deployed tool with sign-in that tracks at least one intern end to end.
+> A deployed tool with sign-in that tracks at least one intern end to end.
 
-**Activity tags** · code · design
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `design`

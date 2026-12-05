@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Beginner
+
 # Personas from interviews
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Who the brand's customers really are.
 
@@ -12,8 +12,6 @@ Interview 5 customers of a business type you choose and turn what you learn into
 
 ## Win Condition
 
-3 personas based on 5 short interviews.
+> 3 personas based on 5 short interviews.
 
-**Activity tags** · research · design
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `design`

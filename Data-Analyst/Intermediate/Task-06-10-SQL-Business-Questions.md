@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Data Analyst](../README.md) &nbsp;›&nbsp; Intermediate
+
 # 10 SQL business questions
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Real questions, real queries.
 
@@ -12,8 +12,6 @@ Write 10 SQL queries that answer business questions on a sample store database (
 
 ## Win Condition
 
-10 working queries, each explained.
+> 10 working queries, each explained.
 
-**Activity tags** · code · document
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `document`

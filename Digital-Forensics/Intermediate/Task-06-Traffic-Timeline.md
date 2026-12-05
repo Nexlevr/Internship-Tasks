@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Forensics](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Traffic timeline
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Rebuild what happened over a month.
 
@@ -12,8 +12,6 @@ Using demo or real data, build a timeline of a month's traffic with every campai
 
 ## Win Condition
 
-A timeline with the cause of the biggest change identified.
+> A timeline with the cause of the biggest change identified.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `document`

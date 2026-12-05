@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Filmmaking & Video Editing](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI short film
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A 60 to 90 second film about one Nexlevr service.
 
@@ -12,8 +12,6 @@ Direct a 60 to 90 second AI short film about one Nexlevr service (for example AI
 
 ## Win Condition
 
-A finished film with sound and grade.
+> A finished film with sound and grade.
 
-**Activity tags** · video
-
-**XP** · 200
+**Activity tags** &nbsp; `video`

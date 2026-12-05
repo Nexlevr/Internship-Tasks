@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Security Awareness](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Run and measure a mini campaign
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Launch it and report real numbers.
 
@@ -12,8 +12,6 @@ Run a small awareness campaign for a real brand, club or your own page for 2 wee
 
 ## Win Condition
 
-Before and after numbers from a real 2-week campaign, published.
+> Before and after numbers from a real 2-week campaign, published.
 
-**Activity tags** · post · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `post` `spreadsheet`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Privacy Engineering](../README.md) &nbsp;›&nbsp; Advanced
+
 # Personal data cleaner
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Remove personal details from exports.
 
@@ -12,8 +12,6 @@ Build a script that finds and masks emails, phone numbers and names in a custome
 
 ## Win Condition
 
-A working script with before and after examples.
+> A working script with before and after examples.
 
-**Activity tags** · code · document
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `document`

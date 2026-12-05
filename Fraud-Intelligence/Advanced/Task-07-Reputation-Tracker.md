@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Fraud Intelligence](../README.md) &nbsp;›&nbsp; Advanced
+
 # Reputation tracker
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Flag new problems week over week.
 
@@ -12,8 +12,6 @@ Build a tracker or small dashboard fed from reviews and mentions that flags new 
 
 ## Win Condition
 
-A tracker that flags new topics automatically.
+> A tracker that flags new topics automatically.
 
-**Activity tags** · spreadsheet · code
-
-**XP** · 300
+**Activity tags** &nbsp; `spreadsheet` `code`

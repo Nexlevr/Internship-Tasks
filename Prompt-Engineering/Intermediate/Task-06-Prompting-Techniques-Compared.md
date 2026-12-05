@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Prompting techniques compared
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Zero-shot, few-shot and step-by-step prompts head to head.
 
@@ -12,8 +12,6 @@ Compare zero-shot, few-shot and step-by-step prompting on one job, such as sorti
 
 ## Win Condition
 
-A results table for 30 examples and a published accuracy comparison.
+> A results table for 30 examples and a published accuracy comparison.
 
-**Activity tags** · spreadsheet · post
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `post`

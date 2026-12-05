@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Adoption](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI output quality checklist
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Build a checklist and test it on 20 AI outputs.
 
@@ -12,8 +12,6 @@ Build a quality checklist for AI-written business content (accuracy, brand voice
 
 ## Win Condition
 
-The checklist, plus a sheet showing all 20 outputs scored and how often each check caught a problem.
+> The checklist, plus a sheet showing all 20 outputs scored and how often each check caught a problem.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `document` `spreadsheet`

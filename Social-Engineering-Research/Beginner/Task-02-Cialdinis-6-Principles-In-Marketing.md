@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Social Engineering Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # Cialdini's 6 principles in marketing
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Explain influence with real brand examples.
 
@@ -12,8 +12,6 @@ Write a short explainer on Cialdini's 6 principles of influence, with one real b
 
 ## Win Condition
 
-An explainer with one brand example per principle.
+> An explainer with one brand example per principle.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

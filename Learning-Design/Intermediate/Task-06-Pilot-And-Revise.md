@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Learning Design](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Pilot and revise
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Test with 5 learners.
 
@@ -12,8 +12,6 @@ Run your module with 5 learners, measure before and after, and revise it.
 
 ## Win Condition
 
-Before and after scores and your revisions.
+> Before and after scores and your revisions.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Strategy & Operations](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Leadership KPI spec
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Define the 10 metrics leadership should track.
 
@@ -12,8 +12,6 @@ Write a KPI dashboard spec for leadership: 10 metrics with definitions, data sou
 
 ## Win Condition
 
-10 metrics with definitions, sources and cadence.
+> 10 metrics with definitions, sources and cadence.
 
-**Activity tags** · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet`

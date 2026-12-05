@@ -1,20 +1,22 @@
+[Task catalogue](../README.md) &nbsp;›&nbsp; [Data, Design & Product](../README.md#data-design-product)
+
 # Strategy & Operations
 
-[All domains](../README.md)
+**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
 
 ## Beginner
 
-- [Task 01 — Market brief](Beginner/Task-01-Market-Brief.md)
-- [Task 02 — OKRs for a business](Beginner/Task-02-OKRs-For-A-Business.md)
-- [Task 03 — Project tracker](Beginner/Task-03-Project-Tracker.md)
+- `01` &nbsp; [Market brief](Beginner/Task-01-Market-Brief.md)
+- `02` &nbsp; [OKRs for a business](Beginner/Task-02-OKRs-For-A-Business.md)
+- `03` &nbsp; [Project tracker](Beginner/Task-03-Project-Tracker.md)
 
 ## Intermediate
 
-- [Task 04 — Internship cohort plan](Intermediate/Task-04-Internship-Cohort-Plan.md)
-- [Task 05 — Competitor analysis](Intermediate/Task-05-Competitor-Analysis.md)
-- [Task 06 — Leadership KPI spec](Intermediate/Task-06-Leadership-KPI-Spec.md)
+- `04` &nbsp; [Internship cohort plan](Intermediate/Task-04-Internship-Cohort-Plan.md)
+- `05` &nbsp; [Competitor analysis](Intermediate/Task-05-Competitor-Analysis.md)
+- `06` &nbsp; [Leadership KPI spec](Intermediate/Task-06-Leadership-KPI-Spec.md)
 
 ## Advanced
 
-- [Task 07 — Strategy memo](Advanced/Task-07-Strategy-Memo.md)
-- [Task 08 — Scaling playbook](Advanced/Task-08-Scaling-Playbook.md)
+- `07` &nbsp; [Strategy memo](Advanced/Task-07-Strategy-Memo.md)
+- `08` &nbsp; [Scaling playbook](Advanced/Task-08-Scaling-Playbook.md)

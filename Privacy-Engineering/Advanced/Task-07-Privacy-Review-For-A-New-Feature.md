@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Privacy Engineering](../README.md) &nbsp;›&nbsp; Advanced
+
 # Privacy review for a new feature
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Before a business launches it.
 
@@ -12,8 +12,6 @@ Create a privacy review toolkit for a new website or app feature: what data it u
 
 ## Win Condition
 
-A toolkit applied to one real feature.
+> A toolkit applied to one real feature.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `spreadsheet`

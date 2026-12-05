@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Red Team](../README.md) &nbsp;›&nbsp; Advanced
+
 # Automated testing pipeline
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Track AI quality across versions.
 
@@ -12,8 +12,6 @@ Build a pipeline that generates test inputs, sends them to an AI app, scores the
 
 ## Win Condition
 
-A pipeline that tracks pass rate across versions.
+> A pipeline that tracks pass rate across versions.
 
-**Activity tags** · code · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `spreadsheet`

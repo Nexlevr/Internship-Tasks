@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Beginner
+
 # Find patterns in traffic data
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Spot spikes and drops in sample data.
 
@@ -12,8 +12,6 @@ Use a sample analytics dataset (Google's demo account works). Find 3 unusual spi
 
 ## Win Condition
 
-A table of 3 spikes or drops with likely causes.
+> A table of 3 spikes or drops with likely causes.
 
-**Activity tags** · spreadsheet
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet`

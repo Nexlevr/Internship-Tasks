@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Evaluate your agent
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Measure accuracy, cost and time on 10 questions.
 
@@ -12,8 +12,6 @@ Create a 10-question test set with expected answers, and measure your agent's ac
 
 ## Win Condition
 
-A 10-question test set with expected answers and measured results.
+> A 10-question test set with expected answers and measured results.
 
-**Activity tags** · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet`

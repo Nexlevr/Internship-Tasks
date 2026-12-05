@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Filmmaking & Video Editing](../README.md) &nbsp;›&nbsp; Advanced
+
 # Nexlevr brand film
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Tell the Nexlevr story in 2 to 3 minutes.
 
@@ -12,8 +12,6 @@ Produce a 2 to 3 minute Nexlevr brand film that tells the company story, with a 
 
 ## Win Condition
 
-A treatment and a finished, graded film.
+> A treatment and a finished, graded film.
 
-**Activity tags** · video
-
-**XP** · 300
+**Activity tags** &nbsp; `video`

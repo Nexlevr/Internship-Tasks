@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Tech Ethics Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # Marketing ethics case study
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Unpack a brand controversy.
 
@@ -12,8 +12,6 @@ Pick a real brand that faced backlash for a misleading ad, insensitive post or d
 
 ## Win Condition
 
-An 800-word case study with lessons.
+> An 800-word case study with lessons.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

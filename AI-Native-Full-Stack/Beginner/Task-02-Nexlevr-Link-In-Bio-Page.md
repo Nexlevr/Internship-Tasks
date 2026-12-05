@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI-Native Full Stack](../README.md) &nbsp;›&nbsp; Beginner
+
 # Nexlevr link-in-bio page
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 One page with every Nexlevr link.
 
@@ -12,8 +12,6 @@ Build a small link-in-bio page for Nexlevr (website, WhatsApp channel, Instagram
 
 ## Win Condition
 
-A live page that works on mobile.
+> A live page that works on mobile.
 
-**Activity tags** · code · design
-
-**XP** · 100
+**Activity tags** &nbsp; `code` `design`

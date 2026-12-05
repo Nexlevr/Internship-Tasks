@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Application Security](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Quality test an AI feature
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A test plan for a chatbot or AI writer.
 
@@ -12,8 +12,6 @@ Write a quality test plan for an AI feature (a support chatbot or product-descri
 
 ## Win Condition
 
-A test plan with results from running it.
+> A test plan with results from running it.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `document` `spreadsheet`

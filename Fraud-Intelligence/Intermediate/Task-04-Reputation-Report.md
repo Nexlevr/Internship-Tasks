@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Fraud Intelligence](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Reputation report
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Chart a brand's online reputation.
 
@@ -12,8 +12,6 @@ Analyse 100 reviews and social mentions of a brand from the last 6 months. Chart
 
 ## Win Condition
 
-Charts of reputation trends with a short summary.
+> Charts of reputation trends with a short summary.
 
-**Activity tags** · spreadsheet · design
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `design`

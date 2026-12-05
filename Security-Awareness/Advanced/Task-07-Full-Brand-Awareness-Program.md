@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Security Awareness](../README.md) &nbsp;›&nbsp; Advanced
+
 # Full brand awareness program
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A 3-month awareness plan for a startup.
 
@@ -12,8 +12,6 @@ Design a full 3-month awareness program for a startup: audience segments, messag
 
 ## Win Condition
 
-A 3-month program with calendar, budget and metrics.
+> A 3-month program with calendar, budget and metrics.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `spreadsheet`

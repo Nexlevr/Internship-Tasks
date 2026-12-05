@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Red Team](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Join a public AI challenge
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Compete, then share what you learned.
 
@@ -12,8 +12,6 @@ Join a public AI or prompt challenge (a hackathon, Kaggle competition or prompt 
 
 ## Win Condition
 
-A published write-up of your approach and lessons.
+> A published write-up of your approach and lessons.
 
-**Activity tags** · post
-
-**XP** · 200
+**Activity tags** &nbsp; `post`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Adoption](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Map a workflow and measure time saved
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Find where AI fits in one real business process.
 
@@ -12,8 +12,6 @@ Map one real business workflow end to end (for example, posting a weekly offer o
 
 ## Win Condition
 
-A workflow diagram with AI steps marked, and before/after timings.
+> A workflow diagram with AI steps marked, and before/after timings.
 
-**Activity tags** · design · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `spreadsheet`

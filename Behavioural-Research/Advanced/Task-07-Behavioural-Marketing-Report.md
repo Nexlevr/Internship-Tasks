@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Behavioural Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Behavioural marketing report
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 One industry, many examples.
 
@@ -12,8 +12,6 @@ Research how one industry (food delivery, edtech or fashion) uses behavioural ta
 
 ## Win Condition
 
-A report with a dataset and recommendations.
+> A report with a dataset and recommendations.
 
-**Activity tags** · research · document
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `document`

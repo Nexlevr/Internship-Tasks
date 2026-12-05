@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Human Factors](../README.md) &nbsp;›&nbsp; Beginner
+
 # How people shop online
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A survey of 20 people.
 
@@ -12,8 +12,6 @@ Survey 20 people on how they find, compare and buy products online, and share th
 
 ## Win Condition
 
-3 findings from 20 responses.
+> 3 findings from 20 responses.
 
-**Activity tags** · research · post
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `post`

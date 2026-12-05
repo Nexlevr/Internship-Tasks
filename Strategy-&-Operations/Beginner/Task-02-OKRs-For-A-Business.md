@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Strategy & Operations](../README.md) &nbsp;›&nbsp; Beginner
+
 # OKRs for a business
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Goals you can actually measure.
 
@@ -12,8 +12,6 @@ Write a quarter of OKRs for a small business or brand you choose, with how each 
 
 ## Win Condition
 
-An OKR set with measurement for each.
+> An OKR set with measurement for each.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

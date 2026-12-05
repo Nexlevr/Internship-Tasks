@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI-Native Full Stack](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Internship application tracker
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Collect and review Nexlevr applications.
 
@@ -12,8 +12,6 @@ Build a Nexlevr internship application tracker: a form, a database and an admin 
 
 ## Win Condition
 
-A deployed app where a new application shows up in the admin list.
+> A deployed app where a new application shows up in the admin list.
 
-**Activity tags** · code
-
-**XP** · 200
+**Activity tags** &nbsp; `code`

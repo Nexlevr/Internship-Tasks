@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Learning Design](../README.md) &nbsp;›&nbsp; Advanced
+
 # Client onboarding course
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Teach a client to use what you built.
 
@@ -12,8 +12,6 @@ Create a short course that teaches a client to run their new website, AI tool or
 
 ## Win Condition
 
-A complete onboarding course.
+> A complete onboarding course.
 
-**Activity tags** · document · video
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `video`

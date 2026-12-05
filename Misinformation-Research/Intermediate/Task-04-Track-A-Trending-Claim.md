@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Misinformation Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Track a trending claim
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Follow one story for 2 weeks.
 
@@ -12,8 +12,6 @@ Track one trending product or brand claim for 2 weeks: where it started, who sha
 
 ## Win Condition
 
-A timeline of how the claim spread and changed.
+> A timeline of how the claim spread and changed.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

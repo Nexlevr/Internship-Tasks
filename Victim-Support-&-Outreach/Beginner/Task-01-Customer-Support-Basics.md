@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Victim Support & Outreach](../README.md) &nbsp;›&nbsp; Beginner
+
 # Customer support basics
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 How to handle an upset customer.
 
@@ -12,8 +12,6 @@ Learn the basics of empathetic customer support. Write what to say and what to a
 
 ## Win Condition
 
-A short guide with example phrases.
+> A short guide with example phrases.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

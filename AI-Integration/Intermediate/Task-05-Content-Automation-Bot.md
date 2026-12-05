@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Integration](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Content automation bot
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Turn a blog post into social posts automatically.
 
@@ -12,8 +12,6 @@ Build an n8n or Make automation that takes each new blog post from an RSS feed, 
 
 ## Win Condition
 
-A working automation that delivers AI-written captions for each new post.
+> A working automation that delivers AI-written captions for each new post.
 
-**Activity tags** · code · video
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `video`

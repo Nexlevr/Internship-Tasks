@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Victim Support & Outreach](../README.md) &nbsp;›&nbsp; Advanced
+
 # Scam prevention outreach session
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Teach a local group how to avoid scams.
 
@@ -12,8 +12,6 @@ Run a community outreach session (at a college or residents' association) on sca
 
 ## Win Condition
 
-A short report with attendance and feedback.
+> A short report with attendance and feedback.
 
-**Activity tags** · workshop
-
-**XP** · 300
+**Activity tags** &nbsp; `workshop`

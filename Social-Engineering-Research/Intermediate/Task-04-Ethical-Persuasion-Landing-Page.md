@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Social Engineering Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Ethical persuasion landing page
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Persuade without tricks.
 
@@ -12,8 +12,6 @@ Design a landing page for a product you choose that uses honest persuasion (real
 
 ## Win Condition
 
-A landing page design with every persuasion choice explained.
+> A landing page design with every persuasion choice explained.
 
-**Activity tags** · design · document
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `document`

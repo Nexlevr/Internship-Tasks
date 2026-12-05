@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Beginner
+
 # Your first tool-using AI
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Let an AI call one function and explain the loop.
 
@@ -12,8 +12,6 @@ Build a simple script where an AI model can call one function (for example, look
 
 ## Win Condition
 
-A working script on GitHub with a README explaining each tool-use step.
+> A working script on GitHub with a README explaining each tool-use step.
 
-**Activity tags** · code · document
-
-**XP** · 100
+**Activity tags** &nbsp; `code` `document`

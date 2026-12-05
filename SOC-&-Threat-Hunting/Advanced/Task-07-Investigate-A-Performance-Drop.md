@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Advanced
+
 # Investigate a performance drop
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Find out why traffic or sales fell.
 
@@ -12,8 +12,6 @@ Using real or demo data, form a hypothesis about why traffic or conversions drop
 
 ## Win Condition
 
-A report with hypothesis, analysis, findings and fixes.
+> A report with hypothesis, analysis, findings and fixes.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

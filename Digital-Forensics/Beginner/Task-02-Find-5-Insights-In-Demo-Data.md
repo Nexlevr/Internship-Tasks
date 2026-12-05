@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Forensics](../README.md) &nbsp;›&nbsp; Beginner
+
 # Find 5 insights in demo data
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Explore a real analytics account.
 
@@ -12,8 +12,6 @@ Explore the Google Analytics demo account and find 5 useful insights (top pages,
 
 ## Win Condition
 
-5 documented insights with screenshots.
+> 5 documented insights with screenshots.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

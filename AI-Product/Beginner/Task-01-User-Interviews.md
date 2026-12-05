@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Product](../README.md) &nbsp;›&nbsp; Beginner
+
 # User interviews
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Find the problem worth solving.
 
@@ -12,8 +12,6 @@ Interview 5 small business owners or customers about a daily frustration AI coul
 
 ## Win Condition
 
-A problem statement based on 5 interviews.
+> A problem statement based on 5 interviews.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

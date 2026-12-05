@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [OSINT Investigator](../README.md) &nbsp;›&nbsp; Beginner
+
 # Find a business's story online
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Piece together a brand's history from public sources.
 
@@ -12,8 +12,6 @@ Pick a local business. Use its website, social pages, reviews and news to piece 
 
 ## Win Condition
 
-A one-page business profile with every source listed.
+> A one-page business profile with every source listed.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

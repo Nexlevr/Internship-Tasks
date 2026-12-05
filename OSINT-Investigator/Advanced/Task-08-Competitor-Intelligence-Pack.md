@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [OSINT Investigator](../README.md) &nbsp;›&nbsp; Advanced
+
 # Competitor intelligence pack
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Everything a client needs on 5 competitors.
 
@@ -12,8 +12,6 @@ Build a competitor pack for a business you choose: 5 competitors' offers, prices
 
 ## Win Condition
 
-A competitor pack with 5 clear opportunities.
+> A competitor pack with 5 clear opportunities.
 
-**Activity tags** · research · slides
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `slides`

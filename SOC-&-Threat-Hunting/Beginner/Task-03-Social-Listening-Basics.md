@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Beginner
+
 # Social listening basics
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Track what people say about a brand.
 
@@ -12,8 +12,6 @@ Pick a brand and track mentions of it across social media and reviews for one we
 
 ## Win Condition
 
-A week of mentions sorted into 4 groups, with totals.
+> A week of mentions sorted into 4 groups, with totals.
 
-**Activity tags** · research · spreadsheet
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `spreadsheet`

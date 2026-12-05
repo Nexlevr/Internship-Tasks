@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Partnerships & Outreach](../README.md) &nbsp;›&nbsp; Advanced
+
 # Close a real partnership
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Deliver it and learn from it.
 
@@ -12,8 +12,6 @@ Land and deliver a real collaboration for a brand, club or your own page. Write 
 
 ## Win Condition
 
-A write-up with results and lessons.
+> A write-up with results and lessons.
 
-**Activity tags** · document · post
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `post`

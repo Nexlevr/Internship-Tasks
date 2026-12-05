@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Critical Review](../README.md) &nbsp;›&nbsp; Advanced
+
 # Review an AI-powered campaign
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 What worked and what felt artificial.
 
@@ -12,8 +12,6 @@ Pick a real brand campaign that used AI (visuals, copy or personalisation). Anal
 
 ## Win Condition
 
-A published review with evidence from audience reactions.
+> A published review with evidence from audience reactions.
 
-**Activity tags** · research · post
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `post`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Human Factors](../README.md) &nbsp;›&nbsp; Intermediate
+
 # A/B test a call to action
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Which button wording gets more clicks?
 
@@ -12,8 +12,6 @@ Test two versions of a button, headline or form with real people (a survey tool 
 
 ## Win Condition
 
-Results for both versions and your conclusion.
+> Results for both versions and your conclusion.
 
-**Activity tags** · research · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `spreadsheet`

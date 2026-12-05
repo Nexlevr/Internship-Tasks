@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [OSINT Investigator](../README.md) &nbsp;›&nbsp; Advanced
+
 # Full market research report
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A market sized and mapped from public data.
 
@@ -12,8 +12,6 @@ Research one market (for example, home bakeries in your city or eco-friendly fas
 
 ## Win Condition
 
-A market report with methods and sources.
+> A market report with methods and sources.
 
-**Activity tags** · research · document
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cyber Law & Data Privacy](../README.md) &nbsp;›&nbsp; Beginner
+
 # Marketing rules compared
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Email, ads and influencer rules in 3 places.
 
@@ -12,8 +12,6 @@ Compare the rules for email marketing, ads and influencer posts in 3 countries o
 
 ## Win Condition
 
-A 10-point comparison table with sources.
+> A 10-point comparison table with sources.
 
-**Activity tags** · spreadsheet
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet`

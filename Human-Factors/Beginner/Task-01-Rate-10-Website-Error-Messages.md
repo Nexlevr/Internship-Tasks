@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Human Factors](../README.md) &nbsp;›&nbsp; Beginner
+
 # Rate 10 website error messages
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Clarity, tone and next step.
 
@@ -12,8 +12,6 @@ Collect 10 error or empty-state messages from websites and apps. Rate each on cl
 
 ## Win Condition
 
-Ratings for 10 messages and a rewrite of the worst.
+> Ratings for 10 messages and a rewrite of the worst.
 
-**Activity tags** · research · design
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `design`

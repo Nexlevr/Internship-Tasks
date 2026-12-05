@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Beginner
+
 # Accessibility check
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Run WAVE or Lighthouse and fix the top issues.
 
@@ -12,8 +12,6 @@ Run WAVE or Lighthouse on a business website. Explain the top accessibility issu
 
 ## Win Condition
 
-The audit results and proposed fixes.
+> The audit results and proposed fixes.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

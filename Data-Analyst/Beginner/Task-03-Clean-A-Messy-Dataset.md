@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Data Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # Clean a messy dataset
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Duplicates, dates and typos.
 
@@ -12,8 +12,6 @@ Take a messy customer or order list and clean it: remove duplicates, fix dates a
 
 ## Win Condition
 
-A clean dataset and a log of every step.
+> A clean dataset and a log of every step.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet` `document`

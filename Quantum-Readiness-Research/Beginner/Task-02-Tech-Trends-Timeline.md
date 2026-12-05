@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Quantum Readiness Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # Tech trends timeline
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Where a technology has been and is going.
 
@@ -12,8 +12,6 @@ Create a timeline infographic for one emerging technology: key moments so far an
 
 ## Win Condition
 
-A timeline infographic with sources.
+> A timeline infographic with sources.
 
-**Activity tags** · design
-
-**XP** · 100
+**Activity tags** &nbsp; `design`

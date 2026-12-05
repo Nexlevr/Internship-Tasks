@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Misinformation Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # Spot misleading ads guide
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Help people spot exaggerated claims.
 
@@ -12,8 +12,6 @@ Create a short guide for families on spotting misleading ads and too-good-to-be-
 
 ## Win Condition
 
-A short guide with real examples.
+> A short guide with real examples.
 
-**Activity tags** · design · document
-
-**XP** · 100
+**Activity tags** &nbsp; `design` `document`

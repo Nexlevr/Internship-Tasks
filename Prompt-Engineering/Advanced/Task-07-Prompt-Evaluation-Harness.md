@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Advanced
+
 # Prompt evaluation harness
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Automatically test prompts across two models.
 
@@ -12,8 +12,6 @@ Build a Python harness that runs your prompt library against test cases on two A
 
 ## Win Condition
 
-A Python harness on GitHub that scores outputs and flags regressions.
+> A Python harness on GitHub that scores outputs and flags regressions.
 
-**Activity tags** · code
-
-**XP** · 300
+**Activity tags** &nbsp; `code`

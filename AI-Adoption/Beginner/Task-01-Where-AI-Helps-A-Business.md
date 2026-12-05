@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Adoption](../README.md) &nbsp;›&nbsp; Beginner
+
 # Where AI helps a business
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Find the time-wasting tasks AI could take over.
 
@@ -12,8 +12,6 @@ Pick a small business you know (a café, salon, tuition centre or online store).
 
 ## Win Condition
 
-A one-page note per task: the task, where AI fits, and where it shouldn't.
+> A one-page note per task: the task, where AI fits, and where it shouldn't.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

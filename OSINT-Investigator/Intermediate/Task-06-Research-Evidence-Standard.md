@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [OSINT Investigator](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Research evidence standard
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Capture sources that others can trust.
 
@@ -12,8 +12,6 @@ Create a standard for saving research evidence (screenshots with URL and date, a
 
 ## Win Condition
 
-A standard applied to one research project.
+> A standard applied to one research project.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

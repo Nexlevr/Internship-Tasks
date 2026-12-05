@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Adoption](../README.md) &nbsp;›&nbsp; Beginner
+
 # Good AI Habits cheat sheet
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A one-page guide for using AI well at work.
 
@@ -12,8 +12,6 @@ Create a one-page 'Good AI Habits' cheat sheet for a small team: how to give AI 
 
 ## Win Condition
 
-A shareable one-page PDF or image with dos, don'ts and examples.
+> A shareable one-page PDF or image with dos, don'ts and examples.
 
-**Activity tags** · design · document
-
-**XP** · 100
+**Activity tags** &nbsp; `design` `document`

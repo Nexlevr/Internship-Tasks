@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Tech Ethics Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # 'Before You Use AI' checklist
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A decision aid for a brand's team.
 
@@ -12,8 +12,6 @@ Create a one-page checklist a brand's team can use before using AI for content, 
 
 ## Win Condition
 
-A one-page checklist ready to share with a team.
+> A one-page checklist ready to share with a team.
 
-**Activity tags** · design · document
-
-**XP** · 100
+**Activity tags** &nbsp; `design` `document`

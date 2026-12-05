@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Policy Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Compare AI company policies
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 How 3 companies say they use AI.
 
@@ -12,8 +12,6 @@ Compare the published AI policies of 3 companies on transparency, data use and h
 
 ## Win Condition
 
-A comparison table with notes.
+> A comparison table with notes.
 
-**Activity tags** · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet`

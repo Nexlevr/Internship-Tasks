@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Knowledge Systems](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Business FAQ chatbot
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Answer customer questions with sources.
 
@@ -12,8 +12,6 @@ Build a RAG chatbot over a business's FAQs, policies and product pages (a brand 
 
 ## Win Condition
 
-A chatbot that cites the source page for every answer.
+> A chatbot that cites the source page for every answer.
 
-**Activity tags** · code
-
-**XP** · 200
+**Activity tags** &nbsp; `code`

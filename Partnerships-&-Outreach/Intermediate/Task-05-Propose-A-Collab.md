@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Partnerships & Outreach](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Propose a collab
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A joint campaign or event.
 
@@ -12,8 +12,6 @@ Write a collaboration proposal between two brands: idea, roles, promotion and wh
 
 ## Win Condition
 
-A proposal ready to send.
+> A proposal ready to send.
 
-**Activity tags** · document · slides
-
-**XP** · 200
+**Activity tags** &nbsp; `document` `slides`

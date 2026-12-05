@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Integration](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Connect an AI to business data
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Wrap a data file in an API and use function calling.
 
@@ -12,8 +12,6 @@ Wrap a business data file (a JSON or CSV menu, product list or price list) in a 
 
 ## Win Condition
 
-A small API and a demo of the AI answering customer questions from it.
+> A small API and a demo of the AI answering customer questions from it.
 
-**Activity tags** · code
-
-**XP** · 200
+**Activity tags** &nbsp; `code`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Behavioural Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Audit 3 subscription flows
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Sign-up and cancellation fairness.
 
@@ -12,8 +12,6 @@ Audit sign-up and cancellation for 3 subscription apps or services against fair 
 
 ## Win Condition
 
-Scores for 3 flows with notes.
+> Scores for 3 flows with notes.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `document`

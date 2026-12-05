@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Forensics](../README.md) &nbsp;›&nbsp; Advanced
+
 # Analytics setup playbook
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Set up tracking right for any business.
 
@@ -12,8 +12,6 @@ Create a playbook for setting up analytics for a small business in the first wee
 
 ## Win Condition
 
-A playbook a small business could follow.
+> A playbook a small business could follow.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

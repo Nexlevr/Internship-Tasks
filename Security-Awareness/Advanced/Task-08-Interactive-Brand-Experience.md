@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Security Awareness](../README.md) &nbsp;›&nbsp; Advanced
+
 # Interactive brand experience
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A choose-your-path story that showcases a brand.
 
@@ -12,8 +12,6 @@ Build an interactive choose-your-path experience (a web page, quiz or Instagram 
 
 ## Win Condition
 
-A playable interactive experience with a lesson at every step.
+> A playable interactive experience with a lesson at every step.
 
-**Activity tags** · code · design
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `design`

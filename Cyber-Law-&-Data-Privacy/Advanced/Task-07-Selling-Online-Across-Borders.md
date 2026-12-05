@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cyber Law & Data Privacy](../README.md) &nbsp;›&nbsp; Advanced
+
 # Selling online across borders
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A compliance guide for a startup.
 
@@ -12,8 +12,6 @@ Write a guide for a startup selling online in several countries: privacy, consen
 
 ## Win Condition
 
-A guide with a 90-day roadmap.
+> A guide with a 90-day roadmap.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

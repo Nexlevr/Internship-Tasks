@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Website monitoring dashboard
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Uptime, speed and errors in one view.
 
@@ -12,8 +12,6 @@ Set up free monitoring for a website (UptimeRobot, PageSpeed Insights, Google Se
 
 ## Win Condition
 
-A working dashboard with screenshots of the alerts or reports.
+> A working dashboard with screenshots of the alerts or reports.
 
-**Activity tags** · code · design
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `design`

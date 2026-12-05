@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Beginner
+
 # Vague vs structured prompts
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 See how role, context and format change an AI's answer.
 
@@ -12,8 +12,6 @@ Write the same request (an Instagram caption for a product launch) as a vague pr
 
 ## Win Condition
 
-A side-by-side of both prompts and outputs, with a short note on what changed and why.
+> A side-by-side of both prompts and outputs, with a short note on what changed and why.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

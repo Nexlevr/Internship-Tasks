@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Tech Ethics Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Bias check of an AI image tool
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Who does it show, and who does it leave out?
 
@@ -12,8 +12,6 @@ Ask an AI image tool for 20 marketing images ('a doctor', 'a CEO', 'a happy fami
 
 ## Win Condition
 
-A table of 20 results with patterns and better prompts.
+> A table of 20 results with patterns and better prompts.
 
-**Activity tags** · research · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `spreadsheet`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Wellbeing Program](../README.md) &nbsp;›&nbsp; Beginner
+
 # Creator burnout survey
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 What wears content creators down.
 
@@ -12,8 +12,6 @@ Survey 15 creators or social media managers on stress, posting pressure and tool
 
 ## Win Condition
 
-A summary of the top pain points.
+> A summary of the top pain points.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

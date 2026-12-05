@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Global Communications](../README.md) &nbsp;›&nbsp; Advanced
+
 # Multi-region campaign
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 3 regions, tailored messages.
 
@@ -12,8 +12,6 @@ Plan a campaign for a brand in 3 regions with tailored messages, channels and ti
 
 ## Win Condition
 
-A campaign plan per region.
+> A campaign plan per region.
 
-**Activity tags** · document · slides
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `slides`

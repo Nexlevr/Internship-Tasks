@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Deepfake Verification Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # AI visuals guide for brands
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 When and how to use AI images well.
 
@@ -12,8 +12,6 @@ Make a guide for brands on using AI-generated visuals: good uses, common flaws (
 
 ## Win Condition
 
-A guide with annotated examples.
+> A guide with annotated examples.
 
-**Activity tags** · design
-
-**XP** · 100
+**Activity tags** &nbsp; `design`

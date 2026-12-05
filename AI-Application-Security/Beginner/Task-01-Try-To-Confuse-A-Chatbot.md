@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Application Security](../README.md) &nbsp;›&nbsp; Beginner
+
 # Try to confuse a chatbot
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Find where a public AI chatbot gets things wrong.
 
@@ -12,8 +12,6 @@ Pick a brand's public AI chatbot or an AI assistant you use. Ask it 15 tricky bu
 
 ## Win Condition
 
-15 questions with the answers rated and the problems explained.
+> 15 questions with the answers rated and the problems explained.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

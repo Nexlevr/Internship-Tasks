@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Human Factors](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Heuristic review of a website
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Apply 10 usability rules.
 
@@ -12,8 +12,6 @@ Review a small business website against Nielsen's 10 usability heuristics and su
 
 ## Win Condition
 
-A heuristic review with prioritised fixes.
+> A heuristic review with prioritised fixes.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Wellbeing Program](../README.md) &nbsp;›&nbsp; Advanced
+
 # Measure program impact
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Before and after, reported honestly.
 
@@ -12,8 +12,6 @@ Run a short version of your program and measure the impact with before and after
 
 ## Win Condition
 
-An evaluation report with before and after results.
+> An evaluation report with before and after results.
 
-**Activity tags** · research · document
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `document`

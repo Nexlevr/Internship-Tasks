@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Learning Design](../README.md) &nbsp;›&nbsp; Beginner
+
 # Lecture to micro-lesson
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 20 minutes down to 5.
 
@@ -12,8 +12,6 @@ Turn a 20-minute tutorial on a digital skill into a 5-minute lesson with one pra
 
 ## Win Condition
 
-A 5-minute lesson outline.
+> A 5-minute lesson outline.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Knowledge Systems](../README.md) &nbsp;›&nbsp; Beginner
+
 # Explain embeddings simply
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A one-page visual and a tiny demo.
 
@@ -12,8 +12,6 @@ Explain embeddings to a non-technical friend with a one-page visual and a tiny d
 
 ## Win Condition
 
-A visual explainer and a demo showing similar sentences close together.
+> A visual explainer and a demo showing similar sentences close together.
 
-**Activity tags** · design · code
-
-**XP** · 100
+**Activity tags** &nbsp; `design` `code`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cloud Security](../README.md) &nbsp;›&nbsp; Advanced
+
 # Automatic deploys and backups
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Set up a pipeline that ships safely.
 
@@ -12,8 +12,6 @@ Set up automatic deployment from GitHub for a site, plus scheduled backups and a
 
 ## Win Condition
 
-A working pipeline with automatic deploys, backups and alerts.
+> A working pipeline with automatic deploys, backups and alerts.
 
-**Activity tags** · code
-
-**XP** · 300
+**Activity tags** &nbsp; `code`

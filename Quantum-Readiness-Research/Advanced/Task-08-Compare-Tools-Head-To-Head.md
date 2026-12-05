@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Quantum Readiness Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Compare tools head to head
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Benchmark tools and publish the results.
 
@@ -12,8 +12,6 @@ Benchmark 3 tools for one job (AI image generators, website builders or AI writi
 
 ## Win Condition
 
-A published results table with practical advice.
+> A published results table with practical advice.
 
-**Activity tags** · spreadsheet · post
-
-**XP** · 300
+**Activity tags** &nbsp; `spreadsheet` `post`

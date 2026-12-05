@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Content & Storytelling](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI-assisted content engine
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Make a week of content in an afternoon.
 
@@ -12,8 +12,6 @@ Build a workflow using AI tools to turn one long piece (a blog or video) into a 
 
 ## Win Condition
 
-A workflow and the week of content it produced.
+> A workflow and the week of content it produced.
 
-**Activity tags** · document · post
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `post`

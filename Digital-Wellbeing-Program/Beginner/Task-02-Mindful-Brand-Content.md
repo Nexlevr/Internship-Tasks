@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Wellbeing Program](../README.md) &nbsp;›&nbsp; Beginner
+
 # Mindful brand content
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Posts that respect people's attention.
 
@@ -12,8 +12,6 @@ Write 5 social posts for a brand you choose that add real value without clickbai
 
 ## Win Condition
 
-5 posts with a note on why each respects attention.
+> 5 posts with a note on why each respects attention.
 
-**Activity tags** · document · post
-
-**XP** · 100
+**Activity tags** &nbsp; `document` `post`

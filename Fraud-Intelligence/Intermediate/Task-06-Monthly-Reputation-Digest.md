@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Fraud Intelligence](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Monthly reputation digest
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A newsletter on what customers are saying.
 
@@ -12,8 +12,6 @@ Design a monthly 'what customers are saying' digest for a business, and publish 
 
 ## Win Condition
 
-The first two published issues.
+> The first two published issues.
 
-**Activity tags** · design · post
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `post`

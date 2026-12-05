@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cloud Security](../README.md) &nbsp;›&nbsp; Advanced
+
 # Hosting plan for a startup
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Choose the right setup and cost it.
 
@@ -12,8 +12,6 @@ Write a hosting and infrastructure plan for a mock startup (website, app, databa
 
 ## Win Condition
 
-A plan with costed options and a clear recommendation.
+> A plan with costed options and a clear recommendation.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `spreadsheet`

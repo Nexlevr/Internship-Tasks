@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Global Communications](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Localise a lesson
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Adapt one lesson for two regions.
 
@@ -12,8 +12,6 @@ Localise one Nexlevr internship lesson for two different regions (for example, S
 
 ## Win Condition
 
-Two localised versions with cultural notes.
+> Two localised versions with cultural notes.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

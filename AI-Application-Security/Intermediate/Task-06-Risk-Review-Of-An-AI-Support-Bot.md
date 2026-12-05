@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Application Security](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Risk review of an AI support bot
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 What could go wrong and how to prevent it.
 
@@ -12,8 +12,6 @@ For a support bot that can look up orders and offer refunds, draw how data flows
 
 ## Win Condition
 
-A data-flow diagram and the top 10 risks with fixes.
+> A data-flow diagram and the top 10 risks with fixes.
 
-**Activity tags** · design · document
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `document`

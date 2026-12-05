@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Application Security](../README.md) &nbsp;›&nbsp; Advanced
+
 # 50-case AI test suite
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Reusable tests for accuracy, tone and off-topic requests.
 
@@ -12,8 +12,6 @@ Build a reusable test suite of 50 inputs covering accuracy, brand tone, off-topi
 
 ## Win Condition
 
-A 50-case suite and results for two app versions.
+> A 50-case suite and results for two app versions.
 
-**Activity tags** · code · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `spreadsheet`

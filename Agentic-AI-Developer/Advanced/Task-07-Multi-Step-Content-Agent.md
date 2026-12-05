@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Advanced
+
 # Multi-step content agent
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Planner, researcher, writer and reviewer working together.
 
@@ -12,8 +12,6 @@ Build a multi-step agent (planner → researcher → writer → reviewer) that p
 
 ## Win Condition
 
-A weekly content pack produced by the agent, with logged tool calls and reviewer catches.
+> A weekly content pack produced by the agent, with logged tool calls and reviewer catches.
 
-**Activity tags** · code · document
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `document`

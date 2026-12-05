@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Quantum Readiness Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Try a new technology
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Test it hands-on and report back.
 
@@ -12,8 +12,6 @@ Try one new technology hands-on (an AI video tool, an AR filter maker or a no-co
 
 ## Win Condition
 
-Notes and screenshots or a short video of what you tried.
+> Notes and screenshots or a short video of what you tried.
 
-**Activity tags** · research · video
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `video`

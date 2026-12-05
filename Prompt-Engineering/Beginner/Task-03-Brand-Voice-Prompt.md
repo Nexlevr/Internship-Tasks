@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Beginner
+
 # Brand voice prompt
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Make AI write like one specific brand.
 
@@ -12,8 +12,6 @@ Pick a brand you like. Study its website and social posts, then write a prompt t
 
 ## Win Condition
 
-The brand voice prompt plus 5 outputs compared with real examples.
+> The brand voice prompt plus 5 outputs compared with real examples.
 
-**Activity tags** · document · research
-
-**XP** · 100
+**Activity tags** &nbsp; `document` `research`

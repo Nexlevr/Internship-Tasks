@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Critical Review](../README.md) &nbsp;›&nbsp; Beginner
+
 # Human edit vs AI draft
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Show what a good editor adds.
 
@@ -12,8 +12,6 @@ Take an AI draft for a brand's social post or email, edit it by hand, and show b
 
 ## Win Condition
 
-Before and after versions with every edit explained.
+> Before and after versions with every edit explained.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

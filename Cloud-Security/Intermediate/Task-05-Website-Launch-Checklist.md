@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cloud Security](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Website launch checklist
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Everything to check before going live.
 
@@ -12,8 +12,6 @@ Write a launch checklist for a small business website (domain, SSL, backups, ana
 
 ## Win Condition
 
-A checklist applied to one site with the results.
+> A checklist applied to one site with the results.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

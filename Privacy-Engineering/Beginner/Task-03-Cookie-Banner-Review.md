@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Privacy Engineering](../README.md) &nbsp;›&nbsp; Beginner
+
 # Cookie banner review
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Good and bad consent designs.
 
@@ -12,8 +12,6 @@ Screenshot cookie banners from 10 websites and rate how fair and clear each one 
 
 ## Win Condition
 
-10 annotated banners with ratings.
+> 10 annotated banners with ratings.
 
-**Activity tags** · research · design
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `design`

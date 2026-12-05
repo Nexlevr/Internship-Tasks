@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Add guardrails to your agent
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Step limits, allowed tools, cost caps and approvals.
 
@@ -12,8 +12,6 @@ Add guardrails to your agent: a step limit, an allowed-tool list, a cost cap, an
 
 ## Win Condition
 
-Your agent with all 4 guardrails working and a short demo of each.
+> Your agent with all 4 guardrails working and a short demo of each.
 
-**Activity tags** · code
-
-**XP** · 200
+**Activity tags** &nbsp; `code`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Knowledge Systems](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Test 3 chunking strategies
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Find which one finds the right answer most often.
 
@@ -12,8 +12,6 @@ Test 3 ways of splitting documents (fixed size, by heading, by paragraph) on the
 
 ## Win Condition
 
-Results across 20 questions showing which strategy works best.
+> Results across 20 questions showing which strategy works best.
 
-**Activity tags** · spreadsheet · research
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `research`

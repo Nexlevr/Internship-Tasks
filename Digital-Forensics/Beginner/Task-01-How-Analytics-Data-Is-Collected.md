@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Forensics](../README.md) &nbsp;›&nbsp; Beginner
+
 # How analytics data is collected
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 From click to report.
 
@@ -12,8 +12,6 @@ Write an explainer of how website analytics works: what is tracked, how cookies 
 
 ## Win Condition
 
-An explainer with a diagram.
+> An explainer with a diagram.
 
-**Activity tags** · design · document
-
-**XP** · 100
+**Activity tags** &nbsp; `design` `document`

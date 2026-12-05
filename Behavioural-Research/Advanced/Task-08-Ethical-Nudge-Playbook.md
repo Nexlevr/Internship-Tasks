@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Behavioural Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Ethical nudge playbook
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 15 nudges for marketing teams.
 
@@ -12,8 +12,6 @@ Write a playbook of 15 evidence-based, ethical nudges for marketing teams, with 
 
 ## Win Condition
 
-A playbook of 15 nudges with limits.
+> A playbook of 15 nudges with limits.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

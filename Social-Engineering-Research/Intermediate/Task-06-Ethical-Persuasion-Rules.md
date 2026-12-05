@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Social Engineering Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Ethical persuasion rules
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A code of practice for a marketing team.
 
@@ -12,8 +12,6 @@ Write a short code of practice for ethical marketing: what persuasion is fine, w
 
 ## Win Condition
 
-A one-to-two page code of practice with examples.
+> A one-to-two page code of practice with examples.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

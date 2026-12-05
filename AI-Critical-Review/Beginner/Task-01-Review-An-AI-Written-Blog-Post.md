@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Critical Review](../README.md) &nbsp;›&nbsp; Beginner
+
 # Review an AI-written blog post
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Is it accurate, original and on-brand?
 
@@ -12,8 +12,6 @@ Ask an AI tool to write a 600-word blog post for a brand you choose. Check every
 
 ## Win Condition
 
-The post marked up with fact checks, weak lines and a tone score.
+> The post marked up with fact checks, weak lines and a tone score.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Systems Analyst](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI use-case intake template
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Help a company approve or reject AI ideas.
 
@@ -12,8 +12,6 @@ Build a reusable AI use-case intake template that a company can use to approve o
 
 ## Win Condition
 
-A template tested on 5 example proposals.
+> A template tested on 5 example proposals.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

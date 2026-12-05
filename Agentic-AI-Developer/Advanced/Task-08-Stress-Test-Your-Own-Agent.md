@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Advanced
+
 # Stress-test your own agent
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Find where it breaks, then fix it.
 
@@ -12,8 +12,6 @@ Test your agent with tricky inputs: confusing instructions, misleading web pages
 
 ## Win Condition
 
-A write-up of what broke, the fixes shipped, and before/after tests.
+> A write-up of what broke, the fixes shipped, and before/after tests.
 
-**Activity tags** · code · document
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `document`

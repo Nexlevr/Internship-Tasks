@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Learning Design](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Design a full module
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Objectives to real-world task.
 
@@ -12,8 +12,6 @@ Design a module for small business owners on one skill (Google Business Profile,
 
 ## Win Condition
 
-A complete module.
+> A complete module.
 
-**Activity tags** · document · slides
-
-**XP** · 200
+**Activity tags** &nbsp; `document` `slides`

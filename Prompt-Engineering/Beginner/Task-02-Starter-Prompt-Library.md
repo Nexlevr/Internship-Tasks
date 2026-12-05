@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Beginner
+
 # Starter prompt library
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 10 reusable prompts for everyday business work.
 
@@ -12,8 +12,6 @@ Build a library of 10 reusable prompts for a small business (social captions, pr
 
 ## Win Condition
 
-10 named prompts, each with its purpose and an example output.
+> 10 named prompts, each with its purpose and an example output.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

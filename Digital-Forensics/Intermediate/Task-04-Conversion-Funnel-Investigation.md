@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Forensics](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Conversion funnel investigation
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Where do visitors drop off?
 
@@ -12,8 +12,6 @@ Map the steps from landing on a site to buying or signing up (demo or real data)
 
 ## Win Condition
 
-A funnel map with drop-off rates and 3 fixes.
+> A funnel map with drop-off rates and 3 fixes.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

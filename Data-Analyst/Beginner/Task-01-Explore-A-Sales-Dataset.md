@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Data Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # Explore a sales dataset
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Answer 5 business questions.
 
@@ -12,8 +12,6 @@ Use a free sales or e-commerce dataset (Kaggle has many). Answer 5 questions: be
 
 ## Win Condition
 
-A sheet answering all 5 questions with the working shown.
+> A sheet answering all 5 questions with the working shown.
 
-**Activity tags** · spreadsheet
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet`

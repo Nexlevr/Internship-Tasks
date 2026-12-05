@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Quantum Readiness Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Digital readiness self-check
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A scoring model businesses can run themselves.
 
@@ -12,8 +12,6 @@ Create a self-assessment a small business can run to score its digital and AI re
 
 ## Win Condition
 
-A self-assessment with scoring and a maturity scale.
+> A self-assessment with scoring and a maturity scale.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `spreadsheet`

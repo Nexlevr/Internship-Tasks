@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Application Security](../README.md) &nbsp;›&nbsp; Advanced
+
 # Professional AI app review
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A full quality review with findings and fixes.
 
@@ -12,8 +12,6 @@ Run a full review of your own AI app or an open-source one: scope, test cases, f
 
 ## Win Condition
 
-A report with scope, test cases, findings, reproduction steps and fixes.
+> A report with scope, test cases, findings, reproduction steps and fixes.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

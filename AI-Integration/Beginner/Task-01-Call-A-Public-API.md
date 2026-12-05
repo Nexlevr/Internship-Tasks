@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Integration](../README.md) &nbsp;›&nbsp; Beginner
+
 # Call a public API
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Make and document real API requests in Postman.
 
@@ -12,8 +12,6 @@ Call a free public API useful to a business (weather, currency exchange, maps or
 
 ## Win Condition
 
-A published Postman collection with every request and response documented.
+> A published Postman collection with every request and response documented.
 
-**Activity tags** · code · document
-
-**XP** · 100
+**Activity tags** &nbsp; `code` `document`

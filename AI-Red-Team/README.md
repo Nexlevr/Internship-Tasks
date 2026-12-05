@@ -1,20 +1,22 @@
+[Task catalogue](../README.md) &nbsp;›&nbsp; [Cyber & AI Security](../README.md#cyber-ai-security)
+
 # AI Red Team
 
-[All domains](../README.md)
+**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
 
 ## Beginner
 
-- [Task 01 — Chatbot test plan](Beginner/Task-01-Chatbot-Test-Plan.md)
-- [Task 02 — Test AI factual reliability](Beginner/Task-02-Test-AI-Factual-Reliability.md)
-- [Task 03 — Responsible AI testing guide](Beginner/Task-03-Responsible-AI-Testing-Guide.md)
+- `01` &nbsp; [Chatbot test plan](Beginner/Task-01-Chatbot-Test-Plan.md)
+- `02` &nbsp; [Test AI factual reliability](Beginner/Task-02-Test-AI-Factual-Reliability.md)
+- `03` &nbsp; [Responsible AI testing guide](Beginner/Task-03-Responsible-AI-Testing-Guide.md)
 
 ## Intermediate
 
-- [Task 04 — Automated AI testing](Intermediate/Task-04-Automated-AI-Testing.md)
-- [Task 05 — AI quality across languages](Intermediate/Task-05-AI-Quality-Across-Languages.md)
-- [Task 06 — Join a public AI challenge](Intermediate/Task-06-Join-A-Public-AI-Challenge.md)
+- `04` &nbsp; [Automated AI testing](Intermediate/Task-04-Automated-AI-Testing.md)
+- `05` &nbsp; [AI quality across languages](Intermediate/Task-05-AI-Quality-Across-Languages.md)
+- `06` &nbsp; [Join a public AI challenge](Intermediate/Task-06-Join-A-Public-AI-Challenge.md)
 
 ## Advanced
 
-- [Task 07 — Full AI product test](Advanced/Task-07-Full-AI-Product-Test.md)
-- [Task 08 — Automated testing pipeline](Advanced/Task-08-Automated-Testing-Pipeline.md)
+- `07` &nbsp; [Full AI product test](Advanced/Task-07-Full-AI-Product-Test.md)
+- `08` &nbsp; [Automated testing pipeline](Advanced/Task-08-Automated-Testing-Pipeline.md)

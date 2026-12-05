@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Design a booking flow in Figma
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Choose, book, pay, confirm.
 
@@ -12,8 +12,6 @@ Design a full booking or ordering flow in Figma for a business you choose (a sal
 
 ## Win Condition
 
-A Figma flow covering all four steps.
+> A Figma flow covering all four steps.
 
-**Activity tags** · design
-
-**XP** · 200
+**Activity tags** &nbsp; `design`

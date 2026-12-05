@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Beginner
+
 # Daily trends digest agent
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Summarise industry news for a brand every day.
 
@@ -12,8 +12,6 @@ Build an agent that reads 5 RSS feeds or news sources for an industry you choose
 
 ## Win Condition
 
-A working agent that outputs a daily 5-bullet digest with source links and post ideas.
+> A working agent that outputs a daily 5-bullet digest with source links and post ideas.
 
-**Activity tags** · code
-
-**XP** · 100
+**Activity tags** &nbsp; `code`

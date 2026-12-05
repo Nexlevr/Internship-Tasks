@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Adoption](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Run an 'AI at Work' workshop
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Teach a small group to use AI in 30 minutes.
 
@@ -12,8 +12,6 @@ Design a 30-minute 'AI at Work' session for a small business team or college clu
 
 ## Win Condition
 
-Slides, photos or a recording of the session, and a summary of attendee feedback.
+> Slides, photos or a recording of the session, and a summary of attendee feedback.
 
-**Activity tags** · slides · workshop
-
-**XP** · 200
+**Activity tags** &nbsp; `slides` `workshop`

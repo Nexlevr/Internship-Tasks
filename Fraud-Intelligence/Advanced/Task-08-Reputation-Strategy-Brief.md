@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Fraud Intelligence](../README.md) &nbsp;›&nbsp; Advanced
+
 # Reputation strategy brief
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Turn reviews into a growth plan.
 
@@ -12,8 +12,6 @@ Write a brief for a business that turns review insights into actions: fixes, new
 
 ## Win Condition
 
-A brief with prioritised actions.
+> A brief with prioritised actions.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

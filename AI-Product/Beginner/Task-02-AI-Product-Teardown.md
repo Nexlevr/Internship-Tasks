@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Product](../README.md) &nbsp;›&nbsp; Beginner
+
 # AI product teardown
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 What works, what's broken, what to add.
 
@@ -12,8 +12,6 @@ Tear down an AI product a business uses (a chatbot, AI writer or design tool): u
 
 ## Win Condition
 
-A teardown with one new feature idea.
+> A teardown with one new feature idea.
 
-**Activity tags** · document · post
-
-**XP** · 100
+**Activity tags** &nbsp; `document` `post`

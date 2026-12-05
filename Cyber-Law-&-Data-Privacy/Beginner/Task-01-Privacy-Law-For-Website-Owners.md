@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cyber Law & Data Privacy](../README.md) &nbsp;›&nbsp; Beginner
+
 # Privacy law for website owners
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 What a small business must do.
 
@@ -12,8 +12,6 @@ Explain in plain language what privacy laws (GDPR, India's DPDP Act or your coun
 
 ## Win Condition
 
-A 2-page explainer for business owners.
+> A 2-page explainer for business owners.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

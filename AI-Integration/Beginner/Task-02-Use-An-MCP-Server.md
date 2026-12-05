@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Integration](../README.md) &nbsp;›&nbsp; Beginner
+
 # Use an MCP server
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Connect an AI to a tool and explain the permissions.
 
@@ -12,8 +12,6 @@ Install an existing MCP server (filesystem, fetch or a Google Drive server) in a
 
 ## Win Condition
 
-A demo recording plus a note on the permissions you granted and why.
+> A demo recording plus a note on the permissions you granted and why.
 
-**Activity tags** · video · document
-
-**XP** · 100
+**Activity tags** &nbsp; `video` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI-Native Full Stack](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI helper for the internship
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Answer questions from a short FAQ.
 
@@ -12,8 +12,6 @@ Add an AI helper to a Nexlevr page that answers questions about the internship f
 
 ## Win Condition
 
-A working helper and the FAQ it answers from.
+> A working helper and the FAQ it answers from.
 
-**Activity tags** · code · document
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `document`

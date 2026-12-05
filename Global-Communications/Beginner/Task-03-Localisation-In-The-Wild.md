@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Global Communications](../README.md) &nbsp;›&nbsp; Beginner
+
 # Localisation in the wild
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 How brands adapt one campaign.
 
@@ -12,8 +12,6 @@ Compare how 3 global brands adapt the same campaign in two countries.
 
 ## Win Condition
 
-A comparison of 3 brands across two countries.
+> A comparison of 3 brands across two countries.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Strategy & Operations](../README.md) &nbsp;›&nbsp; Advanced
+
 # Strategy memo
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Answer one real business question.
 
@@ -12,8 +12,6 @@ Write a strategy memo that answers one real question (for example, 'Should Nexle
 
 ## Win Condition
 
-A memo with options and a recommendation.
+> A memo with options and a recommendation.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

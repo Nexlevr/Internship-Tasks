@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Filmmaking & Video Editing](../README.md) &nbsp;›&nbsp; Beginner
+
 # Recut and caption
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Turn a long video into short clips.
 
@@ -12,8 +12,6 @@ Take a Nexlevr video or talk and cut it into 3 short clips with captions, a hook
 
 ## Win Condition
 
-3 captioned clips under 45 seconds each.
+> 3 captioned clips under 45 seconds each.
 
-**Activity tags** · video
-
-**XP** · 100
+**Activity tags** &nbsp; `video`

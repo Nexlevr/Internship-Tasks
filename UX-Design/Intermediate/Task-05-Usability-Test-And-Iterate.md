@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Usability test and iterate
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Test with 5 people, then make version 2.
 
@@ -12,8 +12,6 @@ Test your flow with 5 people, record the problems, and design an improved versio
 
 ## Win Condition
 
-Issues from 5 tests and an improved version 2.
+> Issues from 5 tests and an improved version 2.
 
-**Activity tags** · research · design
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `design`

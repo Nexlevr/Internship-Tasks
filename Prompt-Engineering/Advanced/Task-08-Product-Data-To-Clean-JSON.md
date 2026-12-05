@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Advanced
+
 # Product data to clean JSON
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Turn messy product info into structured data reliably.
 
@@ -12,8 +12,6 @@ Design a prompt that turns messy product information (supplier notes, photos' te
 
 ## Win Condition
 
-A working prompt with schema validation, retries and documented failure cases.
+> A working prompt with schema validation, retries and documented failure cases.
 
-**Activity tags** · code · document
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `document`

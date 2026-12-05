@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Policy Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI policy template for clients
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A ready-to-use template for small businesses.
 
@@ -12,8 +12,6 @@ Create an AI policy template a small business can fill in: tools allowed, data r
 
 ## Win Condition
 
-A fill-in template with guidance notes.
+> A fill-in template with guidance notes.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `spreadsheet`

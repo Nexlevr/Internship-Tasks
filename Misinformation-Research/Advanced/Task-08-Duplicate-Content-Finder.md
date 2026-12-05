@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Misinformation Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Duplicate content finder
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Detect copy-paste content across posts.
 
@@ -12,8 +12,6 @@ Build a notebook or tool that finds near-duplicate posts or reviews in a dataset
 
 ## Win Condition
 
-A notebook or tool that groups near-duplicate content.
+> A notebook or tool that groups near-duplicate content.
 
-**Activity tags** · code
-
-**XP** · 300
+**Activity tags** &nbsp; `code`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI-assisted review triage
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Let AI sort customer feedback, then check it.
 
@@ -12,8 +12,6 @@ Use an AI tool to sort 30 customer reviews or messages by urgency and topic. Com
 
 ## Win Condition
 
-30 messages with both sortings and notes on the AI's mistakes.
+> 30 messages with both sortings and notes on the AI's mistakes.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `document`

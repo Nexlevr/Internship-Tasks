@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Policy Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI readiness report for an agency
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 What an agency must do first.
 
@@ -12,8 +12,6 @@ Write a 3-page report on what a digital agency using AI must do: disclosure, cli
 
 ## Win Condition
 
-A 3-page report with first steps.
+> A 3-page report with first steps.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

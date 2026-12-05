@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Policy Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI news tracker
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Keep up with AI rules for 4 weeks.
 
@@ -12,8 +12,6 @@ Track AI rule changes that affect marketers and businesses for 4 weeks: 20 entri
 
 ## Win Condition
 
-A tracker with 20 entries and 4 weeks of updates.
+> A tracker with 20 entries and 4 weeks of updates.
 
-**Activity tags** · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Fraud Intelligence](../README.md) &nbsp;›&nbsp; Beginner
+
 # Responding to reviews guide
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 How a brand should reply.
 
@@ -12,8 +12,6 @@ Make a one-page guide for a business on replying to reviews: thank-you replies, 
 
 ## Win Condition
 
-A one-page guide with example replies.
+> A one-page guide with example replies.
 
-**Activity tags** · design · document
-
-**XP** · 100
+**Activity tags** &nbsp; `design` `document`

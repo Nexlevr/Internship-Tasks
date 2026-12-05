@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Systems Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # Learn from 3 AI failures
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 What went wrong when businesses used AI badly.
 
@@ -12,8 +12,6 @@ Find 3 public stories of AI going wrong in business (a chatbot giving wrong refu
 
 ## Win Condition
 
-3 short case notes, each with the failure, impact and one preventive check.
+> 3 short case notes, each with the failure, impact and one preventive check.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

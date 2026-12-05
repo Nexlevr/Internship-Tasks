@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Security Awareness](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Micro-content series
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Short weekly lessons that build brand trust.
 
@@ -12,8 +12,6 @@ Create a 4-week series of short educational posts or reels for a brand (one per 
 
 ## Win Condition
 
-4 short lessons with a poll or quiz for each.
+> 4 short lessons with a poll or quiz for each.
 
-**Activity tags** · design · video
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `video`

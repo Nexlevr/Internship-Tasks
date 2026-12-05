@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Social Engineering Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Persuasion playbook for a brand
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 When to use each principle, ethically.
 
@@ -12,8 +12,6 @@ Build a persuasion playbook for a brand you choose: the 6 principles, how the br
 
 ## Win Condition
 
-A playbook with principles, example copy and clear limits.
+> A playbook with principles, example copy and clear limits.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Victim Support & Outreach](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Customer journey map
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 From first contact to happy customer.
 
@@ -12,8 +12,6 @@ Map a customer's journey with a business you choose, showing where they get stuc
 
 ## Win Condition
 
-A journey map with pain points.
+> A journey map with pain points.
 
-**Activity tags** · design · document
-
-**XP** · 200
+**Activity tags** &nbsp; `design` `document`

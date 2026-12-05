@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Write 5 alert rules
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Know when something needs attention.
 
@@ -12,8 +12,6 @@ Write 5 alert rules for a business's website or social channels (for example: tr
 
 ## Win Condition
 
-5 alert rules with triggers and notes on false alarms.
+> 5 alert rules with triggers and notes on false alarms.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

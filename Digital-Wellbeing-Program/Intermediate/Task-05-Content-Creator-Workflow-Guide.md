@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Wellbeing Program](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Content creator workflow guide
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Post consistently without burning out.
 
@@ -12,8 +12,6 @@ Write a guide for a creator or small brand: batching content, scheduling tools, 
 
 ## Win Condition
 
-A practical workflow guide.
+> A practical workflow guide.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

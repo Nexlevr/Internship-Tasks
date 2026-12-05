@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Test and improve one prompt
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Score a prompt on 15 cases and raise the score.
 
@@ -12,8 +12,6 @@ Create a 15-case test set for one prompt (for example, product descriptions) wit
 
 ## Win Condition
 
-A 15-case test set with pass/fail rules and before/after scores.
+> A 15-case test set with pass/fail rules and before/after scores.
 
-**Activity tags** · spreadsheet · research
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `research`

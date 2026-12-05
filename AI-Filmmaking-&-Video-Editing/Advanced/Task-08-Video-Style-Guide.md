@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Filmmaking & Video Editing](../README.md) &nbsp;›&nbsp; Advanced
+
 # Video style guide
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Set the rules for every Nexlevr video.
 
@@ -12,8 +12,6 @@ Write a Nexlevr video style guide (pacing, type, colour, music and caption rules
 
 ## Win Condition
 
-A style guide and two recut videos.
+> A style guide and two recut videos.
 
-**Activity tags** · document · video
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `video`

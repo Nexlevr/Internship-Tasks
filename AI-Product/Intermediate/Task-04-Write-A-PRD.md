@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Product](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Write a PRD
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 One AI feature, fully specified.
 
@@ -12,8 +12,6 @@ Write a product requirements doc for one AI feature for a business you choose (a
 
 ## Win Condition
 
-A PRD covering users, problem, requirements, failure cases and metrics.
+> A PRD covering users, problem, requirements, failure cases and metrics.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

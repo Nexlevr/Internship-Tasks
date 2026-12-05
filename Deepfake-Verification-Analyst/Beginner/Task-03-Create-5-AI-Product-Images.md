@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Deepfake Verification Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # Create 5 AI product images
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Make on-brand visuals with AI.
 
@@ -12,8 +12,6 @@ Use a free AI image tool to create 5 product or lifestyle images for a brand you
 
 ## Win Condition
 
-5 AI images with prompts and your top pick explained.
+> 5 AI images with prompts and your top pick explained.
 
-**Activity tags** · design
-
-**XP** · 100
+**Activity tags** &nbsp; `design`

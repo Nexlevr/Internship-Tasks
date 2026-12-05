@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Data Analyst](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Marketing dashboard
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 5 charts with filters.
 
@@ -12,8 +12,6 @@ Build a Looker Studio or Power BI dashboard for a brand's marketing data (demo d
 
 ## Win Condition
 
-A dashboard with 5 charts and filters.
+> A dashboard with 5 charts and filters.
 
-**Activity tags** · spreadsheet · design
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `design`

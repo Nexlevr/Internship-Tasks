@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Wellbeing Program](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Focus and productivity workshop
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 For students or a small team.
 
@@ -12,8 +12,6 @@ Run a short workshop on focus, AI productivity tools and healthy habits. Collect
 
 ## Win Condition
 
-A workshop deck and the feedback you collected.
+> A workshop deck and the feedback you collected.
 
-**Activity tags** · workshop · slides
-
-**XP** · 200
+**Activity tags** &nbsp; `workshop` `slides`

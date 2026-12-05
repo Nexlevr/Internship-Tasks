@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Global Communications](../README.md) &nbsp;›&nbsp; Beginner
+
 # Translate a brand post
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Note what doesn't translate.
 
@@ -12,8 +12,6 @@ Translate 3 Nexlevr social posts into another language you know. Note the phrase
 
 ## Win Condition
 
-Translated posts and notes on adapted phrases.
+> Translated posts and notes on adapted phrases.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

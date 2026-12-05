@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Quantum Readiness Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Tech readiness inventory
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 What tools does a business use today?
 
@@ -12,8 +12,6 @@ Build a template that lists a business's digital tools (website, payments, CRM, 
 
 ## Win Condition
 
-A filled-in inventory for one sample business.
+> A filled-in inventory for one sample business.
 
-**Activity tags** · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Knowledge Systems](../README.md) &nbsp;›&nbsp; Advanced
+
 # Full brand knowledge assistant
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Daily updates, smart search and cited answers.
 
@@ -12,8 +12,6 @@ Build an assistant that pulls in a brand's website pages and new blog posts auto
 
 ## Win Condition
 
-A working assistant that cites sources and says 'I don't know' when it should.
+> A working assistant that cites sources and says 'I don't know' when it should.
 
-**Activity tags** · code
-
-**XP** · 300
+**Activity tags** &nbsp; `code`

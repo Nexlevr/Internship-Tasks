@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Quantum Readiness Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # 3 ways a trend affects business
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Real examples for one industry.
 
@@ -12,8 +12,6 @@ Pick a trend (AI-generated content, voice shopping or social commerce) and an in
 
 ## Win Condition
 
-An explainer with 3 real examples.
+> An explainer with 3 real examples.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Policy Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # AI rules around the world
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 EU, US, India and one more, on one page.
 
@@ -12,8 +12,6 @@ Summarise how 4 regions approach AI rules on one page, linking to official sourc
 
 ## Win Condition
 
-A one-page summary with sources.
+> A one-page summary with sources.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

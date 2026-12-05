@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Learning Design](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Interactive lesson
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Scenarios with feedback.
 
@@ -12,8 +12,6 @@ Build an interactive lesson (H5P, Genially or a quiz tool) with scenario questio
 
 ## Win Condition
 
-A working interactive lesson.
+> A working interactive lesson.
 
-**Activity tags** · design
-
-**XP** · 200
+**Activity tags** &nbsp; `design`

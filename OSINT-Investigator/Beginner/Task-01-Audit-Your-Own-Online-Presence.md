@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [OSINT Investigator](../README.md) &nbsp;›&nbsp; Beginner
+
 # Audit your own online presence
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 What does a stranger find when they search you?
 
@@ -12,8 +12,6 @@ Search your own name, email and usernames. Write a short report of what someone 
 
 ## Win Condition
 
-A report and a 'personal brand clean-up' checklist.
+> A report and a 'personal brand clean-up' checklist.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Filmmaking & Video Editing](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Intro and outro animation
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A reusable logo intro and outro.
 
@@ -12,8 +12,6 @@ Create a Nexlevr intro and outro animation that other team videos can reuse, wit
 
 ## Win Condition
 
-An intro and outro with a sound sting.
+> An intro and outro with a sound sting.
 
-**Activity tags** · video · design
-
-**XP** · 200
+**Activity tags** &nbsp; `video` `design`

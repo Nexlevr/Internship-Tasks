@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cloud Security](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Deploy a full-stack app
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Front end, database and environment variables.
 
@@ -12,8 +12,6 @@ Deploy a small full-stack app (for example, a booking form that saves to a datab
 
 ## Win Condition
 
-A live app and a deployment guide including rollback.
+> A live app and a deployment guide including rollback.
 
-**Activity tags** · code · document
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `document`

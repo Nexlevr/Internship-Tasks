@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Digital Wellbeing Program](../README.md) &nbsp;›&nbsp; Intermediate
+
 # 4-week healthy work challenge
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Run it with a team.
 
@@ -12,8 +12,6 @@ Design and run a 4-week challenge for a team (focus time, notification limits, b
 
 ## Win Condition
 
-A challenge plan with check-in notes.
+> A challenge plan with check-in notes.
 
-**Activity tags** · workshop · document
-
-**XP** · 200
+**Activity tags** &nbsp; `workshop` `document`

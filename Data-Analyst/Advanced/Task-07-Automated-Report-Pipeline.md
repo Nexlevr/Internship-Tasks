@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Data Analyst](../README.md) &nbsp;›&nbsp; Advanced
+
 # Automated report pipeline
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A weekly report that builds itself.
 
@@ -12,8 +12,6 @@ Build a pipeline that pulls a business's data (sheets, analytics or an API) and 
 
 ## Win Condition
 
-A pipeline that updates the report weekly.
+> A pipeline that updates the report weekly.
 
-**Activity tags** · code · spreadsheet
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `spreadsheet`

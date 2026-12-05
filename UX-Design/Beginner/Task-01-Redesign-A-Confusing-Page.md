@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Beginner
+
 # Redesign a confusing page
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A small business page, before and after.
 
@@ -12,8 +12,6 @@ Pick a small business website page that is hard to use (a menu, booking or prici
 
 ## Win Condition
 
-Before and after screens with 5 changes explained.
+> Before and after screens with 5 changes explained.
 
-**Activity tags** · design
-
-**XP** · 100
+**Activity tags** &nbsp; `design`

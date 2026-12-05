@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Tech Ethics Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI-use guidelines for an agency
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Rules for using AI on client work.
 
@@ -12,8 +12,6 @@ Write AI-use guidelines for a small digital agency: allowed uses, telling client
 
 ## Win Condition
 
-Guidelines with examples for each rule.
+> Guidelines with examples for each rule.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

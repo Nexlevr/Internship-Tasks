@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Adoption](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI adoption playbook
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A complete AI rollout guide for a small business.
 
@@ -12,8 +12,6 @@ Write an AI adoption playbook for a 10–50 person business you choose: approved
 
 ## Win Condition
 
-A 5–10 page playbook with a 90-day rollout plan and clear success metrics.
+> A 5–10 page playbook with a 90-day rollout plan and clear success metrics.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

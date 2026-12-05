@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Quantum Readiness Research](../README.md) &nbsp;›&nbsp; Beginner
+
 # Explain an emerging tech
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Make it simple for a business owner.
 
@@ -12,8 +12,6 @@ Pick one emerging technology (AI agents, AR shopping, voice search or quantum co
 
 ## Win Condition
 
-A 600-word plain-language explainer.
+> A 600-word plain-language explainer.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

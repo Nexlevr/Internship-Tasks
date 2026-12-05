@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cloud Security](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Optimise your own site
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Fix the top performance issues.
 
@@ -12,8 +12,6 @@ Run Lighthouse on a site you built, fix the top 10 issues (images, caching, font
 
 ## Win Condition
 
-Before and after scores showing the top issues fixed.
+> Before and after scores showing the top issues fixed.
 
-**Activity tags** · code · document
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `document`

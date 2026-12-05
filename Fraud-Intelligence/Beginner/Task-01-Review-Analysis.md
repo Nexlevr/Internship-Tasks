@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Fraud Intelligence](../README.md) &nbsp;›&nbsp; Beginner
+
 # Review analysis
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 What customers love and hate.
 
@@ -12,8 +12,6 @@ Collect 50 reviews of a business from Google or app stores. Group them into them
 
 ## Win Condition
 
-Themes from 50 reviews with counts and quotes.
+> Themes from 50 reviews with counts and quotes.
 
-**Activity tags** · research · spreadsheet
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `spreadsheet`

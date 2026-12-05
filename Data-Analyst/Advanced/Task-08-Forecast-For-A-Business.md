@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Data Analyst](../README.md) &nbsp;›&nbsp; Advanced
+
 # Forecast for a business
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Sales or demand, in plain language.
 
@@ -12,8 +12,6 @@ Build a simple forecast of sales or demand for a business and write it up for th
 
 ## Win Condition
 
-A forecast report written for a business owner.
+> A forecast report written for a business owner.
 
-**Activity tags** · document · slides
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `slides`

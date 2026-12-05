@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cyber Law & Data Privacy](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Draft a privacy policy
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A clear one for a real small business.
 
@@ -12,8 +12,6 @@ Draft a plain-language privacy policy for a small business you choose, based on 
 
 ## Win Condition
 
-A complete, readable privacy policy.
+> A complete, readable privacy policy.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Red Team](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Automated AI testing
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Run promptfoo and check the results.
 
@@ -12,8 +12,6 @@ Use promptfoo or a similar tool to run automated tests against an AI prompt or c
 
 ## Win Condition
 
-Test results with your interpretation and manual checks.
+> Test results with your interpretation and manual checks.
 
-**Activity tags** · code · document
-
-**XP** · 200
+**Activity tags** &nbsp; `code` `document`

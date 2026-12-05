@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI monitoring assistant
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Summarise a brand's daily signals automatically.
 
@@ -12,8 +12,6 @@ Build a workflow that collects a brand's daily signals (site traffic, new review
 
 ## Win Condition
 
-A working workflow that produces a daily summary and action list.
+> A working workflow that produces a daily summary and action list.
 
-**Activity tags** · code · design
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `design`

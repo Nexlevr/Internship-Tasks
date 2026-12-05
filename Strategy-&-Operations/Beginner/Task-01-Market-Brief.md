@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Strategy & Operations](../README.md) &nbsp;›&nbsp; Beginner
+
 # Market brief
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A market a brand wants to enter.
 
@@ -12,8 +12,6 @@ Write a one-page brief on a market you choose (AI tools for small businesses, D2
 
 ## Win Condition
 
-A one-page sourced brief.
+> A one-page sourced brief.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI-Native Full Stack](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Certificate lookup
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Check an ID like nexlevr.app/verify does.
 
@@ -12,8 +12,6 @@ Build a certificate lookup page that checks an ID against a JSON list through an
 
 ## Win Condition
 
-A live page that finds a valid ID and rejects a wrong one.
+> A live page that finds a valid ID and rejects a wrong one.
 
-**Activity tags** · code
-
-**XP** · 200
+**Activity tags** &nbsp; `code`

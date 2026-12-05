@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Red Team](../README.md) &nbsp;›&nbsp; Beginner
+
 # Test AI factual reliability
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Catch confident wrong answers.
 
@@ -12,8 +12,6 @@ Ask an AI tool 20 questions with known answers about a brand or industry you kno
 
 ## Win Condition
 
-20 questions with known answers and every confident mistake recorded.
+> 20 questions with known answers and every confident mistake recorded.
 
-**Activity tags** · spreadsheet
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet`

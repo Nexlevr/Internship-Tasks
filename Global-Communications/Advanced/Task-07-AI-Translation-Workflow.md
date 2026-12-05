@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Global Communications](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI translation workflow
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 AI drafts, human review, quality checks.
 
@@ -12,8 +12,6 @@ Design and test a workflow where AI translates content, a human reviews it and y
 
 ## Win Condition
 
-A workflow tested on 5 pieces.
+> A workflow tested on 5 pieces.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

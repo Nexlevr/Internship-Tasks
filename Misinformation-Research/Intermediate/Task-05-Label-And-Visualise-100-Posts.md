@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Misinformation Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Label and visualise 100 posts
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 See how accurate and misleading content spreads.
 
@@ -12,8 +12,6 @@ Collect 100 posts on one product topic, label each as accurate, misleading or ex
 
 ## Win Condition
 
-A labelled dataset and charts of engagement by type.
+> A labelled dataset and charts of engagement by type.
 
-**Activity tags** · spreadsheet · design
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet` `design`

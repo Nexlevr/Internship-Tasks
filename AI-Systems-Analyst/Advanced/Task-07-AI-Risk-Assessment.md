@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Systems Analyst](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI risk assessment
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Assess the risks of an AI assistant rollout.
 
@@ -12,8 +12,6 @@ Produce a full AI risk assessment for a mock Nexlevr AI assistant rollout: proce
 
 ## Win Condition
 
-A risk register with controls and a monitoring plan.
+> A risk register with controls and a monitoring plan.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Victim Support & Outreach](../README.md) &nbsp;›&nbsp; Beginner
+
 # Support channel directory
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Where a brand's customers ask for help.
 
@@ -12,8 +12,6 @@ Map every channel a brand you choose uses for support (email, WhatsApp, chat, so
 
 ## Win Condition
 
-A table of channels with response times.
+> A table of channels with response times.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet` `document`

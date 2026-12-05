@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Deepfake Verification Analyst](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI video ad
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Make a short ad with AI tools.
 
@@ -12,8 +12,6 @@ Create a 15–30 second video ad for a brand using AI tools (script, voiceover, 
 
 ## Win Condition
 
-A finished AI-assisted video ad and a list of tools and steps.
+> A finished AI-assisted video ad and a list of tools and steps.
 
-**Activity tags** · video · document
-
-**XP** · 200
+**Activity tags** &nbsp; `video` `document`

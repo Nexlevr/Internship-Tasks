@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Security Awareness](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Awareness campaign plan
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A 4-week campaign to get a brand noticed.
 
@@ -12,8 +12,6 @@ Plan a 4-week awareness campaign for a brand you choose: goal, audience, key mes
 
 ## Win Condition
 
-A campaign plan with weekly content and reach metrics.
+> A campaign plan with weekly content and reach metrics.
 
-**Activity tags** · document · slides
-
-**XP** · 200
+**Activity tags** &nbsp; `document` `slides`

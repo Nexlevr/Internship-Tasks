@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [OSINT Investigator](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Competitor digital footprint
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Map a competitor's online presence.
 
@@ -12,8 +12,6 @@ Map a company's full online presence using public sources: website pages, social
 
 ## Win Condition
 
-A findings brief covering every channel you found.
+> A findings brief covering every channel you found.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

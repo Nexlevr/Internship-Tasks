@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Critical Review](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Spot AI hallucinations
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Catch made-up facts in business content.
 
@@ -12,8 +12,6 @@ Ask AI tools 15 questions about a real industry or local market. Find every made
 
 ## Win Condition
 
-15 answers with every hallucination flagged and checked.
+> 15 answers with every hallucination flagged and checked.
 
-**Activity tags** · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet`

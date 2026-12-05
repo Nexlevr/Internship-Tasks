@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Deepfake Verification Analyst](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI content policy for a brand
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Rules for using AI images, video and voice.
 
@@ -12,8 +12,6 @@ Write a policy for a brand on AI-generated images, video and voice: allowed uses
 
 ## Win Condition
 
-A policy a brand could adopt as-is.
+> A policy a brand could adopt as-is.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

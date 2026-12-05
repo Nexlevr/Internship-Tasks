@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Human Factors](../README.md) &nbsp;›&nbsp; Advanced
+
 # Human factors review framework
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A way to assess any client's training and warnings.
 
@@ -12,8 +12,6 @@ Create a human factors review framework that Nexlevr could use to assess any cli
 
 ## Win Condition
 
-A framework Nexlevr can reuse with clients.
+> A framework Nexlevr can reuse with clients.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

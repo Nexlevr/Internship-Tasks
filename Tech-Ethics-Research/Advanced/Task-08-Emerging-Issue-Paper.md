@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Tech Ethics Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Emerging issue paper
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 AI influencers, synthetic reviews or AI pricing.
 
@@ -12,8 +12,6 @@ Research one emerging issue in AI marketing and write a short paper with evidenc
 
 ## Win Condition
 
-A published paper with clear recommendations.
+> A published paper with clear recommendations.
 
-**Activity tags** · research · document
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `document`

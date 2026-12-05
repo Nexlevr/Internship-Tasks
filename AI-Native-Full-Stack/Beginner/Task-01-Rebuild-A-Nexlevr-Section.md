@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI-Native Full Stack](../README.md) &nbsp;›&nbsp; Beginner
+
 # Rebuild a Nexlevr section
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Copy one section of nexlevr.app from scratch.
 
@@ -12,8 +12,6 @@ Pick one section of nexlevr.app (the hero, a services card or the footer) and re
 
 ## Win Condition
 
-A deployed link and a GitHub repo with the section.
+> A deployed link and a GitHub repo with the section.
 
-**Activity tags** · code
-
-**XP** · 100
+**Activity tags** &nbsp; `code`

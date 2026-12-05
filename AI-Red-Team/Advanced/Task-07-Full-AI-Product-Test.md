@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Red Team](../README.md) &nbsp;›&nbsp; Advanced
+
 # Full AI product test
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Multi-step testing of a real AI app.
 
@@ -12,8 +12,6 @@ Run a full test of an AI app you built or have permission to test, using long co
 
 ## Win Condition
 
-A findings report with severity ratings.
+> A findings report with severity ratings.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Advanced
+
 # Nexlevr design system
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Colours, type and components for Nexlevr products.
 
@@ -12,8 +12,6 @@ Build a small design system for Nexlevr products (colours, type, components, sta
 
 ## Win Condition
 
-A design system with accessibility notes.
+> A design system with accessibility notes.
 
-**Activity tags** · design
-
-**XP** · 300
+**Activity tags** &nbsp; `design`

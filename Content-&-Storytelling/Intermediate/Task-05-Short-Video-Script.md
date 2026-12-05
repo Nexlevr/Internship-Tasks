@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Content & Storytelling](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Short video script
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A 60-second reel or ad.
 
@@ -12,8 +12,6 @@ Write and shoot (or storyboard) a 60-second video for a brand: hook, story and c
 
 ## Win Condition
 
-A script and a finished or storyboarded video.
+> A script and a finished or storyboarded video.
 
-**Activity tags** · video · document
-
-**XP** · 200
+**Activity tags** &nbsp; `video` `document`

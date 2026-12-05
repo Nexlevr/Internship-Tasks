@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Critical Review](../README.md) &nbsp;›&nbsp; Beginner
+
 # Compare 3 AI tools on one brief
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Same task, three tools, one winner.
 
@@ -12,8 +12,6 @@ Give the same marketing brief (a product description or ad) to 3 AI tools. Compa
 
 ## Win Condition
 
-A comparison table and your pick with reasons.
+> A comparison table and your pick with reasons.
 
-**Activity tags** · spreadsheet · document
-
-**XP** · 100
+**Activity tags** &nbsp; `spreadsheet` `document`

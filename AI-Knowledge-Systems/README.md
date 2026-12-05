@@ -1,20 +1,22 @@
+[Task catalogue](../README.md) &nbsp;›&nbsp; [AI Fluency & Building](../README.md#ai-fluency)
+
 # AI Knowledge Systems
 
-[All domains](../README.md)
+**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
 
 ## Beginner
 
-- [Task 01 — Organise a brand's content](Beginner/Task-01-Organise-A-Brands-Content.md)
-- [Task 02 — Explain embeddings simply](Beginner/Task-02-Explain-Embeddings-Simply.md)
-- [Task 03 — Keyword vs meaning search](Beginner/Task-03-Keyword-Vs-Meaning-Search.md)
+- `01` &nbsp; [Organise a brand's content](Beginner/Task-01-Organise-A-Brands-Content.md)
+- `02` &nbsp; [Explain embeddings simply](Beginner/Task-02-Explain-Embeddings-Simply.md)
+- `03` &nbsp; [Keyword vs meaning search](Beginner/Task-03-Keyword-Vs-Meaning-Search.md)
 
 ## Intermediate
 
-- [Task 04 — Business FAQ chatbot](Intermediate/Task-04-Business-FAQ-Chatbot.md)
-- [Task 05 — Test 3 chunking strategies](Intermediate/Task-05-Test-3-Chunking-Strategies.md)
-- [Task 06 — Content metadata schema](Intermediate/Task-06-Content-Metadata-Schema.md)
+- `04` &nbsp; [Business FAQ chatbot](Intermediate/Task-04-Business-FAQ-Chatbot.md)
+- `05` &nbsp; [Test 3 chunking strategies](Intermediate/Task-05-Test-3-Chunking-Strategies.md)
+- `06` &nbsp; [Content metadata schema](Intermediate/Task-06-Content-Metadata-Schema.md)
 
 ## Advanced
 
-- [Task 07 — Full brand knowledge assistant](Advanced/Task-07-Full-Brand-Knowledge-Assistant.md)
-- [Task 08 — Knowledge assistant evaluation](Advanced/Task-08-Knowledge-Assistant-Evaluation.md)
+- `07` &nbsp; [Full brand knowledge assistant](Advanced/Task-07-Full-Brand-Knowledge-Assistant.md)
+- `08` &nbsp; [Knowledge assistant evaluation](Advanced/Task-08-Knowledge-Assistant-Evaluation.md)

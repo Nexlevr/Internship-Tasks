@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Policy Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Policy brief on AI in marketing
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Evidence and recommendations.
 
@@ -12,8 +12,6 @@ Write a policy brief on one AI-in-marketing issue (AI ads, synthetic influencers
 
 ## Win Condition
 
-A published brief with evidence and recommendations.
+> A published brief with evidence and recommendations.
 
-**Activity tags** · research · document
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `document`

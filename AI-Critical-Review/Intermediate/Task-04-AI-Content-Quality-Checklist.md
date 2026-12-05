@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Critical Review](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI content quality checklist
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 What to check before AI content goes live.
 
@@ -12,8 +12,6 @@ Write a checklist a brand can use to review AI-written content: facts, claims, t
 
 ## Win Condition
 
-A checklist tested on 3 real pieces with results.
+> A checklist tested on 3 real pieces with results.
 
-**Activity tags** · document
-
-**XP** · 200
+**Activity tags** &nbsp; `document`

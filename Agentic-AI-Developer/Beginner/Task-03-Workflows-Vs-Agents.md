@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Agentic AI Developer](../README.md) &nbsp;›&nbsp; Beginner
+
 # Workflows vs agents
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 When a fixed pipeline beats a free-running agent.
 
@@ -12,8 +12,6 @@ Write a short design doc comparing fixed workflows and AI agents: when should a 
 
 ## Win Condition
 
-A short design doc with 3 examples and a clear recommendation for each.
+> A short design doc with 3 examples and a clear recommendation for each.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

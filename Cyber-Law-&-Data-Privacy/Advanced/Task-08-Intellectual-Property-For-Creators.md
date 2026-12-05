@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cyber Law & Data Privacy](../README.md) &nbsp;›&nbsp; Advanced
+
 # Intellectual property for creators
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Who owns AI-made and client content?
 
@@ -12,8 +12,6 @@ Research ownership of logos, client work, stock assets and AI-generated content 
 
 ## Win Condition
 
-A comparison with practical advice for agencies.
+> A comparison with practical advice for agencies.
 
-**Activity tags** · research · document
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `document`

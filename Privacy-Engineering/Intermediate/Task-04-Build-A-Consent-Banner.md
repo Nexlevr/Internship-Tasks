@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Privacy Engineering](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Build a consent banner
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A clear, fair cookie banner.
 
@@ -12,8 +12,6 @@ Build a cookie consent banner for a website that only loads analytics after the 
 
 ## Win Condition
 
-A working banner that blocks analytics until consent.
+> A working banner that blocks analytics until consent.
 
-**Activity tags** · code
-
-**XP** · 200
+**Activity tags** &nbsp; `code`

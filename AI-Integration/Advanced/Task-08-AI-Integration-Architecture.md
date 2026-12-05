@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Integration](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI integration architecture
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Connect AI to 5 business tools safely.
 
@@ -12,8 +12,6 @@ Write an integration plan for connecting AI to 5 tools a business uses (email, G
 
 ## Win Condition
 
-An architecture doc with a diagram covering access, logs and data rules.
+> An architecture doc with a diagram covering access, logs and data rules.
 
-**Activity tags** · document · design
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `design`

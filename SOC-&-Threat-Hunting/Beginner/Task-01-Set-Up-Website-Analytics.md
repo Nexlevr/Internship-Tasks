@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [SOC & Threat Hunting](../README.md) &nbsp;›&nbsp; Beginner
+
 # Set up website analytics
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Track what visitors do on a site.
 
@@ -12,8 +12,6 @@ Set up Google Analytics or a free alternative on a site you own (or a free websi
 
 ## Win Condition
 
-A working analytics setup and a guide to the key metrics.
+> A working analytics setup and a guide to the key metrics.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

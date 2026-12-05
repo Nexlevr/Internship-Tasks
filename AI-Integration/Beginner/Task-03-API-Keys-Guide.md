@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Integration](../README.md) &nbsp;›&nbsp; Beginner
+
 # API keys guide
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 How to store keys safely in a project.
 
@@ -12,8 +12,6 @@ Write a beginner's guide called 'API keys: how to store them safely', covering .
 
 ## Win Condition
 
-A beginner's guide covering .env files, secrets in git and key rotation.
+> A beginner's guide covering .env files, secrets in git and key rotation.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`

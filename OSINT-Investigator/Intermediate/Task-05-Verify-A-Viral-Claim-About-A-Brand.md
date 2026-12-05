@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [OSINT Investigator](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Verify a viral claim about a brand
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Check a trending story before sharing it.
 
@@ -12,8 +12,6 @@ Pick a viral claim about a brand or product. Verify or debunk it using reverse i
 
 ## Win Condition
 
-A published investigation log with your verdict.
+> A published investigation log with your verdict.
 
-**Activity tags** · research · post
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `post`

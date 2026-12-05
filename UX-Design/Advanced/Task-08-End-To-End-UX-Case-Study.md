@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [UX Design](../README.md) &nbsp;›&nbsp; Advanced
+
 # End-to-end UX case study
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Take one problem from research to tested prototype.
 
@@ -12,8 +12,6 @@ Deliver an end-to-end UX case study: research, problem framing, flows, prototype
 
 ## Win Condition
 
-A case study with test results and impact.
+> A case study with test results and impact.
 
-**Activity tags** · design · document
-
-**XP** · 300
+**Activity tags** &nbsp; `design` `document`

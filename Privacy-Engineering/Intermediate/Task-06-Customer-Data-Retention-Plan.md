@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Privacy Engineering](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Customer data retention plan
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 How long to keep each kind of data.
 
@@ -12,8 +12,6 @@ Write a retention plan for a small business: orders, emails, form entries, analy
 
 ## Win Condition
 
-A retention schedule with reasons.
+> A retention schedule with reasons.
 
-**Activity tags** · document · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `document` `spreadsheet`

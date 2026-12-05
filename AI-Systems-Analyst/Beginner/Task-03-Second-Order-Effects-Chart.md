@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Systems Analyst](../README.md) &nbsp;›&nbsp; Beginner
+
 # Second-order effects chart
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Trace the knock-on effects of one AI use.
 
@@ -12,8 +12,6 @@ Pick one AI use in a business (for example, an AI chatbot answering all customer
 
 ## Win Condition
 
-A chart showing the first effect and two further layers of consequences.
+> A chart showing the first effect and two further layers of consequences.
 
-**Activity tags** · design
-
-**XP** · 100
+**Activity tags** &nbsp; `design`

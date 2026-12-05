@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Misinformation Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # Content accuracy process
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Help a brand publish only what's true.
 
@@ -12,8 +12,6 @@ Design a fact-checking process for a brand's content team: who checks what, sour
 
 ## Win Condition
 
-A process with roles, steps and a correction policy.
+> A process with roles, steps and a correction policy.
 
-**Activity tags** · document · design
-
-**XP** · 300
+**Activity tags** &nbsp; `document` `design`

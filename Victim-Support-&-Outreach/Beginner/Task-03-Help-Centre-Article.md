@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Victim Support & Outreach](../README.md) &nbsp;›&nbsp; Beginner
+
 # Help centre article
 
-[Domain index](../README.md) · Beginner · Task 03
-
-## Description
+**Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 A clear how-to for customers.
 
@@ -12,8 +12,6 @@ Write a help centre article for a business you choose (how to order, return or b
 
 ## Win Condition
 
-A finished help article with screenshots.
+> A finished help article with screenshots.
 
-**Activity tags** · document · design
-
-**XP** · 100
+**Activity tags** &nbsp; `document` `design`

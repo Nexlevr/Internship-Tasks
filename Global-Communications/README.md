@@ -1,20 +1,22 @@
+[Task catalogue](../README.md) &nbsp;›&nbsp; [Communication, Creativity & Learning](../README.md#communication)
+
 # Global Communications
 
-[All domains](../README.md)
+**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
 
 ## Beginner
 
-- [Task 01 — Rewrite in plain English](Beginner/Task-01-Rewrite-In-Plain-English.md)
-- [Task 02 — Translate a brand post](Beginner/Task-02-Translate-A-Brand-Post.md)
-- [Task 03 — Localisation in the wild](Beginner/Task-03-Localisation-In-The-Wild.md)
+- `01` &nbsp; [Rewrite in plain English](Beginner/Task-01-Rewrite-In-Plain-English.md)
+- `02` &nbsp; [Translate a brand post](Beginner/Task-02-Translate-A-Brand-Post.md)
+- `03` &nbsp; [Localisation in the wild](Beginner/Task-03-Localisation-In-The-Wild.md)
 
 ## Intermediate
 
-- [Task 04 — International style guide](Intermediate/Task-04-International-Style-Guide.md)
-- [Task 05 — Localise a lesson](Intermediate/Task-05-Localise-A-Lesson.md)
-- [Task 06 — Security glossary](Intermediate/Task-06-Security-Glossary.md)
+- `04` &nbsp; [International style guide](Intermediate/Task-04-International-Style-Guide.md)
+- `05` &nbsp; [Localise a lesson](Intermediate/Task-05-Localise-A-Lesson.md)
+- `06` &nbsp; [Security glossary](Intermediate/Task-06-Security-Glossary.md)
 
 ## Advanced
 
-- [Task 07 — AI translation workflow](Advanced/Task-07-AI-Translation-Workflow.md)
-- [Task 08 — Multi-region campaign](Advanced/Task-08-Multi-Region-Campaign.md)
+- `07` &nbsp; [AI translation workflow](Advanced/Task-07-AI-Translation-Workflow.md)
+- `08` &nbsp; [Multi-region campaign](Advanced/Task-08-Multi-Region-Campaign.md)

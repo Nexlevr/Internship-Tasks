@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Social Engineering Research](../README.md) &nbsp;›&nbsp; Advanced
+
 # A/B test two persuasion styles
 
-[Domain index](../README.md) · Advanced · Task 07
-
-## Description
+**Task 07** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Measure which honest message works better.
 
@@ -12,8 +12,6 @@ Run a small A/B test with real people (a poll, two post versions or two landing 
 
 ## Win Condition
 
-A short report with both versions, results and what you learned.
+> A short report with both versions, results and what you learned.
 
-**Activity tags** · research · document
-
-**XP** · 300
+**Activity tags** &nbsp; `research` `document`

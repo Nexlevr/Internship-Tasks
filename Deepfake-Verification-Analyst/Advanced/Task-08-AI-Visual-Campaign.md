@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Deepfake Verification Analyst](../README.md) &nbsp;›&nbsp; Advanced
+
 # AI visual campaign
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 A full campaign made with AI tools.
 
@@ -12,8 +12,6 @@ Produce a small visual campaign for a brand (5 images and 1 short video) with AI
 
 ## Win Condition
 
-A campaign set plus a workflow write-up.
+> A campaign set plus a workflow write-up.
 
-**Activity tags** · design · video
-
-**XP** · 300
+**Activity tags** &nbsp; `design` `video`

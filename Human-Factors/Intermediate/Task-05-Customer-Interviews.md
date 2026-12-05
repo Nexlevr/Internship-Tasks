@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Human Factors](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Customer interviews
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Why people choose one brand over another.
 
@@ -12,8 +12,6 @@ Interview 5 customers of a business category. Build an affinity map of their rea
 
 ## Win Condition
 
-An affinity map and insight summary.
+> An affinity map and insight summary.
 
-**Activity tags** · research · design
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `design`

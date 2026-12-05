@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Partnerships & Outreach](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Outreach sprint
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 20 personal messages, tracked.
 
@@ -12,8 +12,6 @@ Send 20 personal outreach messages for a real brand, club or your own project, a
 
 ## Win Condition
 
-A tracker with response and conversion rates.
+> A tracker with response and conversion rates.
 
-**Activity tags** · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `spreadsheet`

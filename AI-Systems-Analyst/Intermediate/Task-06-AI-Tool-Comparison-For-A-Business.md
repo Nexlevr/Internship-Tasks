@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI Systems Analyst](../README.md) &nbsp;›&nbsp; Intermediate
+
 # AI tool comparison for a business
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Recommend the right AI tool with evidence.
 
@@ -12,8 +12,6 @@ For a business you choose, compare 3 AI tools for one job (chat support, content
 
 ## Win Condition
 
-A 2-page comparison with a clear recommendation and reasons.
+> A 2-page comparison with a clear recommendation and reasons.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

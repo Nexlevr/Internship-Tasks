@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Behavioural Research](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Test two nudges
 
-[Domain index](../README.md) · Intermediate · Task 05
-
-## Description
+**Task 05** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 A small experiment, reported honestly.
 
@@ -12,8 +12,6 @@ Test two of your nudges with real people (a poll, post or landing page) and repo
 
 ## Win Condition
 
-Results for both nudges.
+> Results for both nudges.
 
-**Activity tags** · research · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `spreadsheet`

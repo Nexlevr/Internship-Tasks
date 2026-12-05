@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Strategy & Operations](../README.md) &nbsp;›&nbsp; Advanced
+
 # Scaling playbook
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Scale a program from 50 to 500 interns.
 
@@ -12,8 +12,6 @@ Design an operating playbook for scaling a program from 50 to 500 interns, cover
 
 ## Win Condition
 
-A playbook covering process, tools and quality.
+> A playbook covering process, tools and quality.
 
-**Activity tags** · document
-
-**XP** · 300
+**Activity tags** &nbsp; `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Deepfake Verification Analyst](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Content credentials explained
 
-[Domain index](../README.md) · Intermediate · Task 06
-
-## Description
+**Task 06** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 What labels on AI content can prove.
 
@@ -12,8 +12,6 @@ Research content credentials and AI labels (C2PA, platform 'AI-generated' tags).
 
 ## Win Condition
 
-A clear explainer with a labelling recommendation.
+> A clear explainer with a labelling recommendation.
 
-**Activity tags** · research · document
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `document`

@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Prompt Engineering](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Versioned marketing prompt library
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Prompts for 5 marketing jobs, tracked over time.
 
@@ -12,8 +12,6 @@ Build a versioned prompt library for 5 marketing workflows (content calendar, ad
 
 ## Win Condition
 
-A library of 5 prompts with version numbers and a changelog.
+> A library of 5 prompts with version numbers and a changelog.
 
-**Activity tags** · document · code
-
-**XP** · 200
+**Activity tags** &nbsp; `document` `code`

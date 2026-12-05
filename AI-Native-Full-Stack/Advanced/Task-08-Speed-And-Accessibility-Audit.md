@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [AI-Native Full Stack](../README.md) &nbsp;›&nbsp; Advanced
+
 # Speed and accessibility audit
 
-[Domain index](../README.md) · Advanced · Task 08
-
-## Description
+**Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
 Measure nexlevr.app, fix it, show the gain.
 
@@ -12,8 +12,6 @@ Run a Lighthouse and accessibility audit on nexlevr.app, then fix the top issues
 
 ## Win Condition
 
-A branch with fixes and a before-and-after score write-up.
+> A branch with fixes and a before-and-after score write-up.
 
-**Activity tags** · code · document
-
-**XP** · 300
+**Activity tags** &nbsp; `code` `document`

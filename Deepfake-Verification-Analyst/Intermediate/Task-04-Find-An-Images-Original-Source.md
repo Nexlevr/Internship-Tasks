@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Deepfake Verification Analyst](../README.md) &nbsp;›&nbsp; Intermediate
+
 # Find an image's original source
 
-[Domain index](../README.md) · Intermediate · Task 04
-
-## Description
+**Task 04** &nbsp;·&nbsp; <kbd>&nbsp;Intermediate&nbsp;</kbd> &nbsp; <kbd>&nbsp;200 XP&nbsp;</kbd>
 
 Trace where a viral image came from.
 
@@ -12,8 +12,6 @@ Use reverse image search and metadata tools on 5 viral images used by brands or 
 
 ## Win Condition
 
-The original source of each image and how you found it.
+> The original source of each image and how you found it.
 
-**Activity tags** · research · spreadsheet
-
-**XP** · 200
+**Activity tags** &nbsp; `research` `spreadsheet`

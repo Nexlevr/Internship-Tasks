@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Cyber Law & Data Privacy](../README.md) &nbsp;›&nbsp; Beginner
+
 # Audit a website's legal pages
 
-[Domain index](../README.md) · Beginner · Task 02
-
-## Description
+**Task 02** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 Privacy policy, terms and cookie banner.
 
@@ -12,8 +12,6 @@ Pick a small business website. Check whether it has a privacy policy, terms, coo
 
 ## Win Condition
 
-A checklist audit with the gaps listed.
+> A checklist audit with the gaps listed.
 
-**Activity tags** · research · document
-
-**XP** · 100
+**Activity tags** &nbsp; `research` `document`

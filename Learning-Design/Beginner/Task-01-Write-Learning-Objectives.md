@@ -1,8 +1,8 @@
+[Task catalogue](../../README.md) &nbsp;›&nbsp; [Learning Design](../README.md) &nbsp;›&nbsp; Beginner
+
 # Write learning objectives
 
-[Domain index](../README.md) · Beginner · Task 01
-
-## Description
+**Task 01** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
 5 objectives using Bloom's verbs.
 
@@ -12,8 +12,6 @@ Write 5 learning objectives for a short lesson on a digital skill (using AI for 
 
 ## Win Condition
 
-5 clear objectives.
+> 5 clear objectives.
 
-**Activity tags** · document
-
-**XP** · 100
+**Activity tags** &nbsp; `document`
