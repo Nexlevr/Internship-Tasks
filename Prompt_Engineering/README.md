@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [AI Fluency & Building](../README.md#ai-fluency)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [AI Fluency & Building](../README.md#ai-fluency)
 
-# Prompt Engineering
+<p align="center"><img src="../assets/icons/square-terminal.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">Prompt Engineering</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Vague vs structured prompts](Beginner/Task-01-Vague-Vs-Structured-Prompts.md)
-- `02` &nbsp; [Starter prompt library](Beginner/Task-02-Starter-Prompt-Library.md)
-- `03` &nbsp; [Brand voice prompt](Beginner/Task-03-Brand-Voice-Prompt.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [Versioned marketing prompt library](Intermediate/Task-04-Versioned-Marketing-Prompt-Library.md)
-- `05` &nbsp; [Test and improve one prompt](Intermediate/Task-05-Test-And-Improve-One-Prompt.md)
-- `06` &nbsp; [Prompting techniques compared](Intermediate/Task-06-Prompting-Techniques-Compared.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [Prompt evaluation harness](Advanced/Task-07-Prompt-Evaluation-Harness.md)
-- `08` &nbsp; [Product data to clean JSON](Advanced/Task-08-Product-Data-To-Clean-JSON.md)
+- [ ] **[Vague vs structured prompts](Beginner/Task-01-Vague-Vs-Structured-Prompts.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `document`
+
+- [ ] **[Starter prompt library](Beginner/Task-02-Starter-Prompt-Library.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Brand voice prompt](Beginner/Task-03-Brand-Voice-Prompt.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document` `research`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[Versioned marketing prompt library](Intermediate/Task-04-Versioned-Marketing-Prompt-Library.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document` `code`
+
+- [ ] **[Test and improve one prompt](Intermediate/Task-05-Test-And-Improve-One-Prompt.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `spreadsheet` `research`
+
+- [ ] **[Prompting techniques compared](Intermediate/Task-06-Prompting-Techniques-Compared.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `spreadsheet` `post`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[Prompt evaluation harness](Advanced/Task-07-Prompt-Evaluation-Harness.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `code`
+
+- [ ] **[Product data to clean JSON](Advanced/Task-08-Product-Data-To-Clean-JSON.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `code` `document`

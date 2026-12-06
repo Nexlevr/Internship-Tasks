@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [AI Fluency & Building](../README.md#ai-fluency)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [AI Fluency & Building](../README.md#ai-fluency)
 
-# AI Adoption
+<p align="center"><img src="../assets/icons/sparkles.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">AI Adoption</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Where AI helps a business](Beginner/Task-01-Where-AI-Helps-A-Business.md)
-- `02` &nbsp; [Good AI Habits cheat sheet](Beginner/Task-02-Good-AI-Habits-Cheat-Sheet.md)
-- `03` &nbsp; [Fact-check the AI](Beginner/Task-03-Fact-Check-The-AI.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [Run an 'AI at Work' workshop](Intermediate/Task-04-Run-An-AI-At-Work-Workshop.md)
-- `05` &nbsp; [AI output quality checklist](Intermediate/Task-05-AI-Output-Quality-Checklist.md)
-- `06` &nbsp; [Map a workflow and measure time saved](Intermediate/Task-06-Map-A-Workflow-And-Measure-Time-Saved.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [AI adoption playbook](Advanced/Task-07-AI-Adoption-Playbook.md)
-- `08` &nbsp; [Run a real AI pilot](Advanced/Task-08-Run-A-Real-AI-Pilot.md)
+- [ ] **[Where AI helps a business](Beginner/Task-01-Where-AI-Helps-A-Business.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `document`
+
+- [ ] **[Good AI Habits cheat sheet](Beginner/Task-02-Good-AI-Habits-Cheat-Sheet.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `design` `document`
+
+- [ ] **[Fact-check the AI](Beginner/Task-03-Fact-Check-The-AI.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `post`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[Run an 'AI at Work' workshop](Intermediate/Task-04-Run-An-AI-At-Work-Workshop.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `slides` `workshop`
+
+- [ ] **[AI output quality checklist](Intermediate/Task-05-AI-Output-Quality-Checklist.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document` `spreadsheet`
+
+- [ ] **[Map a workflow and measure time saved](Intermediate/Task-06-Map-A-Workflow-And-Measure-Time-Saved.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `design` `spreadsheet`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[AI adoption playbook](Advanced/Task-07-AI-Adoption-Playbook.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Run a real AI pilot](Advanced/Task-08-Run-A-Real-AI-Pilot.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `spreadsheet` `post`

@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [Cyber & AI Security](../README.md#cyber-ai-security)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [Cyber & AI Security](../README.md#cyber-ai-security)
 
-# AI Application Security
+<p align="center"><img src="../assets/icons/shield-alert.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">AI Application Security</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Try to confuse a chatbot](Beginner/Task-01-Try-To-Confuse-A-Chatbot.md)
-- `02` &nbsp; [10 ways AI apps go wrong](Beginner/Task-02-10-Ways-AI-Apps-Go-Wrong.md)
-- `03` &nbsp; [How AI chatbots are tricked](Beginner/Task-03-How-AI-Chatbots-Are-Tricked.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [Quality test an AI feature](Intermediate/Task-04-Quality-Test-An-AI-Feature.md)
-- `05` &nbsp; [Build and harden a small AI app](Intermediate/Task-05-Build-And-Harden-A-Small-AI-App.md)
-- `06` &nbsp; [Risk review of an AI support bot](Intermediate/Task-06-Risk-Review-Of-An-AI-Support-Bot.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [Professional AI app review](Advanced/Task-07-Professional-AI-App-Review.md)
-- `08` &nbsp; [50-case AI test suite](Advanced/Task-08-50-Case-AI-Test-Suite.md)
+- [ ] **[Try to confuse a chatbot](Beginner/Task-01-Try-To-Confuse-A-Chatbot.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `document`
+
+- [ ] **[10 ways AI apps go wrong](Beginner/Task-02-10-Ways-AI-Apps-Go-Wrong.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[How AI chatbots are tricked](Beginner/Task-03-How-AI-Chatbots-Are-Tricked.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `design` `document`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[Quality test an AI feature](Intermediate/Task-04-Quality-Test-An-AI-Feature.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document` `spreadsheet`
+
+- [ ] **[Build and harden a small AI app](Intermediate/Task-05-Build-And-Harden-A-Small-AI-App.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `code` `document`
+
+- [ ] **[Risk review of an AI support bot](Intermediate/Task-06-Risk-Review-Of-An-AI-Support-Bot.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `design` `document`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[Professional AI app review](Advanced/Task-07-Professional-AI-App-Review.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[50-case AI test suite](Advanced/Task-08-50-Case-AI-Test-Suite.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `code` `spreadsheet`

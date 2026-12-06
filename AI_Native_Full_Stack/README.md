@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [Data, Design & Product](../README.md#data-design-product)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [Data, Design & Product](../README.md#data-design-product)
 
-# AI-Native Full Stack
+<p align="center"><img src="../assets/icons/layers-3.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">AI-Native Full Stack</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Rebuild a Nexlevr section](Beginner/Task-01-Rebuild-A-Nexlevr-Section.md)
-- `02` &nbsp; [Nexlevr link-in-bio page](Beginner/Task-02-Nexlevr-Link-In-Bio-Page.md)
-- `03` &nbsp; [Prompt log](Beginner/Task-03-Prompt-Log.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [Internship application tracker](Intermediate/Task-04-Internship-Application-Tracker.md)
-- `05` &nbsp; [Certificate lookup](Intermediate/Task-05-Certificate-Lookup.md)
-- `06` &nbsp; [AI helper for the internship](Intermediate/Task-06-AI-Helper-For-The-Internship.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [Nexlevr internal tool](Advanced/Task-07-Nexlevr-Internal-Tool.md)
-- `08` &nbsp; [Speed and accessibility audit](Advanced/Task-08-Speed-And-Accessibility-Audit.md)
+- [ ] **[Rebuild a Nexlevr section](Beginner/Task-01-Rebuild-A-Nexlevr-Section.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `code`
+
+- [ ] **[Nexlevr link-in-bio page](Beginner/Task-02-Nexlevr-Link-In-Bio-Page.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `code` `design`
+
+- [ ] **[Prompt log](Beginner/Task-03-Prompt-Log.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[Internship application tracker](Intermediate/Task-04-Internship-Application-Tracker.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `code`
+
+- [ ] **[Certificate lookup](Intermediate/Task-05-Certificate-Lookup.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `code`
+
+- [ ] **[AI helper for the internship](Intermediate/Task-06-AI-Helper-For-The-Internship.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `code` `document`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[Nexlevr internal tool](Advanced/Task-07-Nexlevr-Internal-Tool.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `code` `design`
+
+- [ ] **[Speed and accessibility audit](Advanced/Task-08-Speed-And-Accessibility-Audit.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `code` `document`

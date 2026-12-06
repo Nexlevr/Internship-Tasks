@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [Ethics, Law & Governance](../README.md#ethics-law)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [Ethics, Law & Governance](../README.md#ethics-law)
 
-# Tech Ethics Research
+<p align="center"><img src="../assets/icons/scale.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">Tech Ethics Research</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Marketing ethics case study](Beginner/Task-01-Marketing-Ethics-Case-Study.md)
-- `02` &nbsp; [Three ethical lenses on an AI feature](Beginner/Task-02-Three-Ethical-Lenses-On-An-AI-Feature.md)
-- `03` &nbsp; ['Before You Use AI' checklist](Beginner/Task-03-Before-You-Use-AI-Checklist.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [AI-use guidelines for an agency](Intermediate/Task-04-AI-Use-Guidelines-For-An-Agency.md)
-- `05` &nbsp; [Bias check of an AI image tool](Intermediate/Task-05-Bias-Check-Of-An-AI-Image-Tool.md)
-- `06` &nbsp; [Ethics discussion workshop](Intermediate/Task-06-Ethics-Discussion-Workshop.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [Responsible AI policy for a brand](Advanced/Task-07-Responsible-AI-Policy-For-A-Brand.md)
-- `08` &nbsp; [Emerging issue paper](Advanced/Task-08-Emerging-Issue-Paper.md)
+- [ ] **[Marketing ethics case study](Beginner/Task-01-Marketing-Ethics-Case-Study.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `document`
+
+- [ ] **[Three ethical lenses on an AI feature](Beginner/Task-02-Three-Ethical-Lenses-On-An-AI-Feature.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **['Before You Use AI' checklist](Beginner/Task-03-Before-You-Use-AI-Checklist.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `design` `document`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[AI-use guidelines for an agency](Intermediate/Task-04-AI-Use-Guidelines-For-An-Agency.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Bias check of an AI image tool](Intermediate/Task-05-Bias-Check-Of-An-AI-Image-Tool.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `research` `spreadsheet`
+
+- [ ] **[Ethics discussion workshop](Intermediate/Task-06-Ethics-Discussion-Workshop.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `workshop` `document`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[Responsible AI policy for a brand](Advanced/Task-07-Responsible-AI-Policy-For-A-Brand.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Emerging issue paper](Advanced/Task-08-Emerging-Issue-Paper.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `research` `document`

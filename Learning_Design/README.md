@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [Communication, Creativity & Learning](../README.md#communication)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [Communication, Creativity & Learning](../README.md#communication)
 
-# Learning Design
+<p align="center"><img src="../assets/icons/book-open-check.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">Learning Design</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Write learning objectives](Beginner/Task-01-Write-Learning-Objectives.md)
-- `02` &nbsp; [Lecture to micro-lesson](Beginner/Task-02-Lecture-To-Micro-Lesson.md)
-- `03` &nbsp; [Evaluate an online course](Beginner/Task-03-Evaluate-An-Online-Course.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [Design a full module](Intermediate/Task-04-Design-A-Full-Module.md)
-- `05` &nbsp; [Interactive lesson](Intermediate/Task-05-Interactive-Lesson.md)
-- `06` &nbsp; [Pilot and revise](Intermediate/Task-06-Pilot-And-Revise.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [Client onboarding course](Advanced/Task-07-Client-Onboarding-Course.md)
-- `08` &nbsp; [Training evaluation framework](Advanced/Task-08-Training-Evaluation-Framework.md)
+- [ ] **[Write learning objectives](Beginner/Task-01-Write-Learning-Objectives.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Lecture to micro-lesson](Beginner/Task-02-Lecture-To-Micro-Lesson.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Evaluate an online course](Beginner/Task-03-Evaluate-An-Online-Course.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[Design a full module](Intermediate/Task-04-Design-A-Full-Module.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document` `slides`
+
+- [ ] **[Interactive lesson](Intermediate/Task-05-Interactive-Lesson.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `design`
+
+- [ ] **[Pilot and revise](Intermediate/Task-06-Pilot-And-Revise.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `research` `document`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[Client onboarding course](Advanced/Task-07-Client-Onboarding-Course.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document` `video`
+
+- [ ] **[Training evaluation framework](Advanced/Task-08-Training-Evaluation-Framework.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document` `spreadsheet`

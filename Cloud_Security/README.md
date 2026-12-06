@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [Cyber & AI Security](../README.md#cyber-ai-security)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [Cyber & AI Security](../README.md#cyber-ai-security)
 
-# Cloud Security
+<p align="center"><img src="../assets/icons/cloud-cog.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">Cloud Security</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Launch a website in the cloud](Beginner/Task-01-Launch-A-Website-In-The-Cloud.md)
-- `02` &nbsp; [Cloud hosting explained](Beginner/Task-02-Cloud-Hosting-Explained.md)
-- `03` &nbsp; [Speed up a website](Beginner/Task-03-Speed-Up-A-Website.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [Optimise your own site](Intermediate/Task-04-Optimise-Your-Own-Site.md)
-- `05` &nbsp; [Website launch checklist](Intermediate/Task-05-Website-Launch-Checklist.md)
-- `06` &nbsp; [Deploy a full-stack app](Intermediate/Task-06-Deploy-A-Full-Stack-App.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [Hosting plan for a startup](Advanced/Task-07-Hosting-Plan-For-A-Startup.md)
-- `08` &nbsp; [Automatic deploys and backups](Advanced/Task-08-Automatic-Deploys-And-Backups.md)
+- [ ] **[Launch a website in the cloud](Beginner/Task-01-Launch-A-Website-In-The-Cloud.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `code` `document`
+
+- [ ] **[Cloud hosting explained](Beginner/Task-02-Cloud-Hosting-Explained.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `design` `document`
+
+- [ ] **[Speed up a website](Beginner/Task-03-Speed-Up-A-Website.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `document`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[Optimise your own site](Intermediate/Task-04-Optimise-Your-Own-Site.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `code` `document`
+
+- [ ] **[Website launch checklist](Intermediate/Task-05-Website-Launch-Checklist.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Deploy a full-stack app](Intermediate/Task-06-Deploy-A-Full-Stack-App.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `code` `document`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[Hosting plan for a startup](Advanced/Task-07-Hosting-Plan-For-A-Startup.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document` `spreadsheet`
+
+- [ ] **[Automatic deploys and backups](Advanced/Task-08-Automatic-Deploys-And-Backups.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `code`

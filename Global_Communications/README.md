@@ -1,22 +1,55 @@
-[Task catalogue](../README.md) &nbsp;›&nbsp; [Communication, Creativity & Learning](../README.md#communication)
+[← Task catalogue](../README.md) &nbsp; / &nbsp; [Communication, Creativity & Learning](../README.md#communication)
 
-# Global Communications
+<p align="center"><img src="../assets/icons/languages.svg" width="44" height="44" alt=""></p>
 
-**8 tasks** &nbsp;·&nbsp; [Beginner](#beginner) · [Intermediate](#intermediate) · [Advanced](#advanced)
+<h1 align="center">Global Communications</h1>
 
-## Beginner
+<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
 
-- `01` &nbsp; [Rewrite in plain English](Beginner/Task-01-Rewrite-In-Plain-English.md)
-- `02` &nbsp; [Translate a brand post](Beginner/Task-02-Translate-A-Brand-Post.md)
-- `03` &nbsp; [Localisation in the wild](Beginner/Task-03-Localisation-In-The-Wild.md)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="210"><a href="#beginner"><strong>Beginner</strong></a><br>3 tasks<br><sub>300 XP</sub></td>
+    <td align="center" width="210"><a href="#intermediate"><strong>Intermediate</strong></a><br>3 tasks<br><sub>600 XP</sub></td>
+    <td align="center" width="210"><a href="#advanced"><strong>Advanced</strong></a><br>2 tasks<br><sub>600 XP</sub></td>
+  </tr>
+</table>
+</div>
 
-## Intermediate
+**Track your progress** — Fork this repository and edit this README in your fork. Change `[ ]` to `[x]` as you finish each task.
 
-- `04` &nbsp; [International style guide](Intermediate/Task-04-International-Style-Guide.md)
-- `05` &nbsp; [Localise a lesson](Intermediate/Task-05-Localise-A-Lesson.md)
-- `06` &nbsp; [Security glossary](Intermediate/Task-06-Security-Glossary.md)
+<a name="beginner"></a>
 
-## Advanced
+## Beginner — Start Here
 
-- `07` &nbsp; [AI translation workflow](Advanced/Task-07-AI-Translation-Workflow.md)
-- `08` &nbsp; [Multi-region campaign](Advanced/Task-08-Multi-Region-Campaign.md)
+- [ ] **[Rewrite in plain English](Beginner/Task-01-Rewrite-In-Plain-English.md)**<br>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Translate a brand post](Beginner/Task-02-Translate-A-Brand-Post.md)**<br>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Localisation in the wild](Beginner/Task-03-Localisation-In-The-Wild.md)**<br>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `document`
+
+<a name="intermediate"></a>
+
+## Intermediate — Go Deeper
+
+- [ ] **[International style guide](Intermediate/Task-04-International-Style-Guide.md)**<br>
+  <sub>Task 04 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Localise a lesson](Intermediate/Task-05-Localise-A-Lesson.md)**<br>
+  <sub>Task 05 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Security glossary](Intermediate/Task-06-Security-Glossary.md)**<br>
+  <sub>Task 06 &nbsp;·&nbsp; <strong>200 XP</strong></sub> &nbsp;·&nbsp; `spreadsheet`
+
+<a name="advanced"></a>
+
+## Advanced — Own It
+
+- [ ] **[AI translation workflow](Advanced/Task-07-AI-Translation-Workflow.md)**<br>
+  <sub>Task 07 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document`
+
+- [ ] **[Multi-region campaign](Advanced/Task-08-Multi-Region-Campaign.md)**<br>
+  <sub>Task 08 &nbsp;·&nbsp; <strong>300 XP</strong></sub> &nbsp;·&nbsp; `document` `slides`
