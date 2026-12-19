@@ -7,3 +7,9 @@
 ## Your Mission
 
 Write 3 outreach email templates (for a college, a startup and an NGO) and get feedback from a mentor.
+
+## Win Condition
+
+> 3 email templates (college, startup and NGO) and a note of the mentor feedback you received.
+
+**Activity tags** &nbsp; `document`

@@ -7,3 +7,9 @@
 ## Your Mission
 
 Create a one-page partnership pitch explaining what partners get from working with Nexlevr.
+
+## Win Condition
+
+> A one-page partnership pitch that shows what partners get from working with Nexlevr.
+
+**Activity tags** &nbsp; `document` `design`

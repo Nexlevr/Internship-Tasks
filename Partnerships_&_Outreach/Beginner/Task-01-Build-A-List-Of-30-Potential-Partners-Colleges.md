@@ -7,3 +7,9 @@
 ## Your Mission
 
 Build a list of 30 potential partners (colleges, student clubs, incubators, NGOs) with a contact route and why each one would care.
+
+## Win Condition
+
+> A list of 30 potential partners, each with a contact route and why they would care.
+
+**Activity tags** &nbsp; `research` `spreadsheet`

@@ -23,13 +23,13 @@
 ## Beginner — Start Here
 
 - [ ] **[Potential partner list](Beginner/Task-01-Build-A-List-Of-30-Potential-Partners-Colleges.md)**<br>
-  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub>
+  <sub>Task 01 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `research` `spreadsheet`
 
 - [ ] **[Outreach email templates](Beginner/Task-02-Write-3-Outreach-Email-Templates-For-A-College.md)**<br>
-  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub>
+  <sub>Task 02 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document`
 
 - [ ] **[Partnership pitch](Beginner/Task-03-Create-A-One-Page-Partnership-Pitch-Explaining-What-Partners.md)**<br>
-  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub>
+  <sub>Task 03 &nbsp;·&nbsp; <strong>100 XP</strong></sub> &nbsp;·&nbsp; `document` `design`
 
 <a name="intermediate"></a>
 
