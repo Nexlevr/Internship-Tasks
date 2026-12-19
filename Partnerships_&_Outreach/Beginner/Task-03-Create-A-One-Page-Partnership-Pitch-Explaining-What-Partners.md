@@ -1,6 +1,6 @@
 [Task catalogue](../../README.md) &nbsp;›&nbsp; [Partnerships & Outreach](../README.md) &nbsp;›&nbsp; Beginner
 
-# Quest 3
+# Partnership pitch
 
 **Task 03** &nbsp;·&nbsp; <kbd>&nbsp;Beginner&nbsp;</kbd> &nbsp; <kbd>&nbsp;100 XP&nbsp;</kbd>
 
