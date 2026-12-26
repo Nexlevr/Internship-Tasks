@@ -4,7 +4,7 @@
 
 <p align="center"><strong>7</strong>&nbsp;Categories &nbsp;·&nbsp; <strong>44</strong>&nbsp;Domains &nbsp;·&nbsp; <strong>352</strong>&nbsp;Tasks</p>
 
-<p align="center"><a href="https://www.nexlevr.app/tasks"><strong>Open the official task platform</strong></a></p>
+<p align="center"><a href="https://nexlevr.janeeshp.com/tasks"><strong>Open the official task platform</strong></a></p>
 
 <p align="center"><strong>Browse by category</strong><br>
 <a href="#ai-fluency">AI&nbsp;Fluency</a> &nbsp;·&nbsp; <a href="#cyber-ai-security">Cybersecurity</a> &nbsp;·&nbsp; <a href="#investigations">Digital&nbsp;Trust</a><br>

@@ -8,7 +8,7 @@ A 30-second reel about Nexlevr.
 
 ## Your Mission
 
-Make a 30-second vertical reel that explains what Nexlevr does, using AI-generated shots, screen recordings of nexlevr.app and on-screen text in the Nexlevr style.
+Make a 30-second vertical reel that explains what Nexlevr does, using AI-generated shots, screen recordings of nexlevr.janeeshp.com and on-screen text in the Nexlevr style.
 
 ## Win Condition
 

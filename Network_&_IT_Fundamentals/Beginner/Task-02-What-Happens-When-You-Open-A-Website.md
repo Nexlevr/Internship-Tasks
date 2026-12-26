@@ -8,7 +8,7 @@ Explain DNS, IP, TCP and HTTPS simply.
 
 ## Your Mission
 
-Explain, step by step, what happens from typing nexlevr.app to the page loading: DNS lookup, IP routing, TCP handshake, HTTPS and the response. Use ping, nslookup and tracert/traceroute to show real evidence.
+Explain, step by step, what happens from typing nexlevr.janeeshp.com to the page loading: DNS lookup, IP routing, TCP handshake, HTTPS and the response. Use ping, nslookup and tracert/traceroute to show real evidence.
 
 ## Win Condition
 

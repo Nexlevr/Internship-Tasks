@@ -4,11 +4,11 @@
 
 **Task 08** &nbsp;·&nbsp; <kbd>&nbsp;Advanced&nbsp;</kbd> &nbsp; <kbd>&nbsp;300 XP&nbsp;</kbd>
 
-Measure nexlevr.app, fix it, show the gain.
+Measure nexlevr.janeeshp.com, fix it, show the gain.
 
 ## Your Mission
 
-Run a Lighthouse and accessibility audit on nexlevr.app, then fix the top issues in a branch and write up the before and after scores.
+Run a Lighthouse and accessibility audit on nexlevr.janeeshp.com, then fix the top issues in a branch and write up the before and after scores.
 
 ## Win Condition
 
