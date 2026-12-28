@@ -1,6 +1,4 @@
-<p align="center"><img src="assets/nexlevr-symbol.png" width="116" alt="NexLevr"></p>
-
-<h1 align="center">NexLevr Internship Tasks</h1>
+<h1 align="center"><a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp" alt="NexLevr Internship Tasks" width="100%"></a></h1>
 
 <p align="center"><strong>7</strong>&nbsp;Categories &nbsp;·&nbsp; <strong>44</strong>&nbsp;Domains &nbsp;·&nbsp; <strong>352</strong>&nbsp;Tasks</p>
 
