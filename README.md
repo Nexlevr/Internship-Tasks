@@ -1,4 +1,4 @@
-<h1 align="center"><a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp" alt="NexLevr Internship Tasks" width="100%"></a></h1>
+<h1 align="center"><a href="https://nexproof.janeeshp.com"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp" alt="NexLevr Internship Tasks" width="100%"></a></h1>
 
 <p align="center">Pick a course. Build real things. Earn your certificate.</p>
 
@@ -9,7 +9,7 @@
 | **[Class 6 to 9](#class-6-to-9)** | School students | First steps with AI: how chatbots work, staying safe and good prompts |
 | **[Class 10 to 12](#class-10-to-12)** | School students | Going deeper: study, research, code and build with AI |
 
-<p align="center"><a href="https://nexlevr.janeeshp.com/tasks"><strong>Open the official task platform</strong></a></p>
+<p align="center"><a href="https://nexproof.janeeshp.com/#apply"><strong>Pick your course on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com/#intern"><strong>Submit your work</strong></a></p>
 
 <a name="new-era"></a>
 
@@ -290,5 +290,8 @@
 <a href="School_Class_10_to_12/Fair_and_Responsible_AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-fair-and-responsible-ai-dark.svg"><img src="assets/cards/school-ai-fair-and-responsible-ai.svg" width="238" alt="Fair and Responsible AI — Level 4 · Class 11 and 12 — Open Guide"></picture></a>
 </p>
 
-<!-- see-every-repo -->
+<!-- nexlevr-links:start -->
+<p align="center"><a href="https://nexlevr.janeeshp.com"><strong>Nexlevr website</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com"><strong>Courses and tasks on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>Every repo</strong></a></p>
+
 <p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
+<!-- nexlevr-links:end -->

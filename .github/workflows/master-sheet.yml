@@ -1,0 +1,16 @@
+name: Master sheet
+
+# Checks that this repo is in the Nexlevr master sheet and still links to everything.
+# The check itself lives in Nexlevr/.github, so it is the same in every repo.
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  connected:
+    uses: Nexlevr/.github/.github/workflows/check-repo.yml@main
