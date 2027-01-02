@@ -1,8 +1,8 @@
 [← Task catalogue](../README.md)
 
-<h1 align="center">Traditional Courses</h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/traditional-courses.webp" alt="Traditional Courses" width="100%"></h1>
 
-<p align="center">Long-running skills that employers still ask for every day.<br><strong>37</strong>&nbsp;courses &nbsp;·&nbsp; <strong>296</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels each</p>
+<p align="center">Long-running skills that employers still ask for every day.</p>
 
 <a name="programming"></a>
 
@@ -89,3 +89,6 @@
 | **[Salesforce](Salesforce/README.md)** | Learn the CRM that sales teams use around the world. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Salesforce_Tasks.pdf) |
 | **[Tally & GST](Tally_and_GST/README.md)** | Keep clean books and understand GST for Indian businesses. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Tally_and_GST_Tasks.pdf) |
 | **[Advanced Excel](Advanced_Excel/README.md)** | Go from simple sheets to tools a business relies on. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Advanced_Excel_Tasks.pdf) |
+
+<!-- see-every-repo -->
+<p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>

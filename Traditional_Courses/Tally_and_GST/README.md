@@ -6,7 +6,7 @@
 
 <p align="center">Keep clean books and understand GST for Indian businesses.</p>
 
-<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available &nbsp;·&nbsp; <a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Tally_and_GST_Tasks.pdf"><strong>PDF</strong></a></p>
+<p align="center"><a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Tally_and_GST_Tasks.pdf"><strong>Open the PDF</strong></a></p>
 
 <div align="center">
 <table>

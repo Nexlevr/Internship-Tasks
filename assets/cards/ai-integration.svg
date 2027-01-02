@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="179" viewBox="0 0 240 179" role="img" aria-labelledby="label">
-<title id="label">AI Integration — 8 Tasks · 3 Levels — Explore Domain</title>
+<title id="label">AI Integration — Beginner to Advanced — Explore Domain</title>
 <!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
 <rect x="2.5" y="2.5" width="235" height="174" rx="13" fill="#FFFFFF" stroke="#CFD2D6"/>
 <rect x="100" y="16" width="40" height="40" rx="12" fill="#FFF0F0"/>
@@ -11,7 +11,7 @@
   <path d="m12 6 6 6 2.3-2.3a2.4 2.4 0 0 0 0-3.4l-2.6-2.6a2.4 2.4 0 0 0-3.4 0Z" /></g>
 <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
 <text x="120" y="83" fill="#191D24" font-size="17" font-weight="700">AI Integration</text>
-<text x="120" y="117" fill="#505961" font-size="12.5">8 Tasks · 3 Levels</text>
+<text x="120" y="117" fill="#505961" font-size="12.5">Beginner to Advanced</text>
 <path d="M19 133H221" stroke="#E1E3E6"/>
 <text x="110" y="159" fill="#191D24" font-size="13.5" font-weight="600">Explore Domain</text>
 </g><path d="M169 154h9m-4-4 4 4-4 4" fill="none" stroke="#191D24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>

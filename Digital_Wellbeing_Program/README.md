@@ -4,8 +4,6 @@
 
 <h1 align="center">Digital Wellbeing Program</h1>
 
-<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available</p>
-
 <div align="center">
 <table>
   <tr>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="179" viewBox="0 0 240 179" role="img" aria-labelledby="label">
-<title id="label">Game Development — 8 Tasks · 3 Levels — Explore Course</title>
+<title id="label">Game Development — Beginner to Advanced — Explore Course</title>
 <!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
 <rect x="2.5" y="2.5" width="235" height="174" rx="13" fill="#191D24" stroke="#3B424B"/>
 <rect x="100" y="16" width="40" height="40" rx="12" fill="#FFE9E9"/>
@@ -10,7 +10,7 @@
   <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" /></g>
 <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
 <text x="120" y="83" fill="#F5F5F4" font-size="17" font-weight="700">Game Development</text>
-<text x="120" y="117" fill="#B6BDC5" font-size="12.5">8 Tasks · 3 Levels</text>
+<text x="120" y="117" fill="#B6BDC5" font-size="12.5">Beginner to Advanced</text>
 <path d="M19 133H221" stroke="#363D46"/>
 <text x="110" y="159" fill="#F5F5F4" font-size="13.5" font-weight="600">Explore Course</text>
 </g><path d="M169 154h9m-4-4 4 4-4 4" fill="none" stroke="#F5F5F4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>

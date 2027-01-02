@@ -6,7 +6,7 @@
 
 <p align="center">Design visuals that get the message across.</p>
 
-<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available &nbsp;·&nbsp; <a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Graphic_Design_Tasks.pdf"><strong>PDF</strong></a></p>
+<p align="center"><a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Graphic_Design_Tasks.pdf"><strong>Open the PDF</strong></a></p>
 
 <div align="center">
 <table>

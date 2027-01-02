@@ -6,7 +6,7 @@
 
 <p align="center">Get ready for placements by learning to think in patterns.</p>
 
-<p align="center"><strong>8</strong>&nbsp;tasks &nbsp;·&nbsp; <strong>3</strong>&nbsp;levels &nbsp;·&nbsp; <strong>1,500 XP</strong>&nbsp;available &nbsp;·&nbsp; <a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Data_Structures_and_Algorithms_Tasks.pdf"><strong>PDF</strong></a></p>
+<p align="center"><a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/Traditional/Data_Structures_and_Algorithms_Tasks.pdf"><strong>Open the PDF</strong></a></p>
 
 <div align="center">
 <table>

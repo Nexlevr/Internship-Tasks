@@ -1,8 +1,10 @@
 [← Task catalogue](../README.md)
 
-<h1 align="center">Work with AI: Class 10 to 12</h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/work-with-ai.webp" alt="Work with AI: Class 10 to 12" width="100%"></h1>
 
-<p align="center">Learn how AI chatbots work and how to use them well.<br><strong>8</strong>&nbsp;guides &nbsp;·&nbsp; <strong>2</strong>&nbsp;levels &nbsp;·&nbsp; prompts to try in every guide</p>
+<h2 align="center">Work with AI: Class 10 to 12</h2>
+
+<p align="center">Learn how AI chatbots work and how to use them well.<br>Every guide has prompts to try.</p>
 
 ## What to Teach at Each Level
 
@@ -38,3 +40,6 @@ Each guide fits one or two class periods. Teach them in order.
 > These guides are for reference. There is nothing to post and nothing to submit. Never type private details into an AI.
 
 **Next:** [Work with AI: Class 6 to 9](../School_Class_6_to_9/README.md)
+
+<!-- see-every-repo -->
+<p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
