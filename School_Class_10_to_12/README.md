@@ -1,26 +1,40 @@
 [← Task catalogue](../README.md)
 
-<h1 align="center">Class 10 to 12</h1>
+<h1 align="center">Work with AI: Class 10 to 12</h1>
 
-<p align="center">Free reference guides for school students.<br><strong>12</strong>&nbsp;guides &nbsp;·&nbsp; topics, key facts, trusted free links and study tips</p>
+<p align="center">Learn how AI chatbots work and how to use them well.<br><strong>8</strong>&nbsp;guides &nbsp;·&nbsp; <strong>2</strong>&nbsp;levels &nbsp;·&nbsp; prompts to try in every guide</p>
 
-| Guide | What it is for | PDF |
+## What to Teach at Each Level
+
+| Level | Class | Students can | Who uses the AI |
+|---|---|---|---|
+| **Level 3: Use well** | Class 10 | Explain how LLMs work, write strong prompts and use AI for study and research. | Students use it themselves, with a parent's permission and the school's rules. |
+| **Level 4: Build** | Class 11 and 12 | Code with AI, build a small chatbot, connect it to your own notes and judge its risks. | Students build on their own computer. A parent or teacher creates any paid or 18+ account. |
+
+Each guide fits one or two class periods. Teach them in order.
+
+## Level 3: Use well (Class 10)
+
+| Guide | What it is about | PDF |
 |---|---|---|
-| **[Class 10 Science](Class_10_Science.md)** | The full science picture before you choose a stream. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Class_10_Science_Reference.pdf) |
-| **[Class 10 Social Science](Class_10_Social_Science.md)** | History, geography, civics and economics for the boards. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Class_10_Social_Science_Reference.pdf) |
-| **[Mathematics](Mathematics.md)** | From Class 10 basics to calculus and probability. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Mathematics_Reference.pdf) |
-| **[Physics](Physics.md)** | Understand the ideas first, then the numbers. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Physics_Reference.pdf) |
-| **[Chemistry](Chemistry.md)** | Physical, organic and inorganic, one clear step at a time. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Chemistry_Reference.pdf) |
-| **[Biology](Biology.md)** | Learn the systems, then the details. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Biology_Reference.pdf) |
-| **[Computer Science](Computer_Science.md)** | Python, databases and networks for school and beyond. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Computer_Science_Reference.pdf) |
-| **[Accountancy & Business Studies](Accountancy_and_Business_Studies.md)** | The language of business, for commerce students. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Accountancy_and_Business_Studies_Reference.pdf) |
-| **[Economics](Economics.md)** | See how choices, prices and policy shape daily life. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Economics_Reference.pdf) |
-| **[English](English.md)** | Score well and learn to write for college and work. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/English_Reference.pdf) |
-| **[Board & Entrance Exam Prep](Board_and_Entrance_Exam_Prep.md)** | Plan your study for boards, JEE, NEET and CUET. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Board_and_Entrance_Exam_Prep_Reference.pdf) |
-| **[Careers After Class 12](Careers_After_Class_12.md)** | Explore every path before you choose. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Careers_After_Class_12_Reference.pdf) |
+| **[How LLMs Work](How_LLMs_Work.md)** | Tokens, training and why a chatbot can be fluent and wrong. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/How_LLMs_Work_Guide.pdf) |
+| **[Prompt Recipes](Prompt_Recipes.md)** | Strong prompts you can use again for school and life. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Prompt_Recipes_Guide.pdf) |
+| **[Study and Revise with AI](Study_and_Revise_with_AI.md)** | Make AI your practice partner for boards and entrance exams. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Study_and_Revise_with_AI_Guide.pdf) |
+| **[Research and Fact-Check](Research_and_Fact_Check.md)** | Use AI to start your research, not to finish it. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Research_and_Fact_Check_Guide.pdf) |
+
+## Level 4: Build (Class 11 and 12)
+
+| Guide | What it is about | PDF |
+|---|---|---|
+| **[Code with AI](Code_with_AI.md)** | Let AI help you learn Python without losing the learning. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Code_with_AI_Guide.pdf) |
+| **[Build Your First Chatbot](Build_Your_First_Chatbot.md)** | From a blank file to a small bot that answers questions. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Build_Your_First_Chatbot_Guide.pdf) |
+| **[AI with Your Own Notes](AI_with_Your_Own_Notes.md)** | Make AI answer from your material, and see how AI agents use tools. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/AI_with_Your_Own_Notes_Guide.pdf) |
+| **[Fair and Responsible AI](Fair_and_Responsible_AI.md)** | Who could be hurt, who decides and what comes next. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_10_to_12/Fair_and_Responsible_AI_Guide.pdf) |
+
+> [!IMPORTANT]
+> Most AI chatbots need you to be 13 or older, with a parent's permission until you are 18. Some are only for adults. Rules change, so check the app's own page first.
 
 > [!NOTE]
-> These pages are for reference only. There are no tasks to post and nothing to submit. If you are under 18, ask a parent or teacher before you create an account on any website.
+> These guides are for reference. There is nothing to post and nothing to submit. Never type private details into an AI.
 
-> [!TIP]
-> Syllabus and exam rules change. Always check your own board's official website.
+**Next:** [Work with AI: Class 6 to 9](../School_Class_6_to_9/README.md)

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="179" viewBox="0 0 240 179" role="img" aria-labelledby="label">
+<title id="label">Prompt Recipes — Level 3 · Class 10 — Open Guide</title>
+<!-- Icon geometry from Lucide 0.400.0. See ../icons/LICENSE.txt. -->
+<rect x="2.5" y="2.5" width="235" height="174" rx="13" fill="#FFFFFF" stroke="#CFD2D6"/>
+<rect x="100" y="16" width="40" height="40" rx="12" fill="#FFF0F0"/>
+<g transform="translate(108 24)" fill="none" stroke="#DC0000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z" />
+  <path d="M6 17h12" /></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+<text x="120" y="83" fill="#191D24" font-size="17" font-weight="700">Prompt Recipes</text>
+<text x="120" y="117" fill="#505961" font-size="12.5">Level 3 · Class 10</text>
+<path d="M19 133H221" stroke="#E1E3E6"/>
+<text x="110" y="159" fill="#191D24" font-size="13.5" font-weight="600">Open Guide</text>
+</g><path d="M169 154h9m-4-4 4 4-4 4" fill="none" stroke="#191D24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

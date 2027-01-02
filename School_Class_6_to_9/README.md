@@ -1,22 +1,39 @@
 [← Task catalogue](../README.md)
 
-<h1 align="center">Class 6 to 9</h1>
+<h1 align="center">Work with AI: Class 6 to 9</h1>
 
-<p align="center">Free reference guides for school students.<br><strong>8</strong>&nbsp;guides &nbsp;·&nbsp; topics, key facts, trusted free links and study tips</p>
+<p align="center">Learn how AI chatbots work and how to use them well.<br><strong>7</strong>&nbsp;guides &nbsp;·&nbsp; <strong>2</strong>&nbsp;levels &nbsp;·&nbsp; prompts to try in every guide</p>
 
-| Guide | What it is for | PDF |
+## What to Teach at Each Level
+
+| Level | Class | Students can | Who uses the AI |
+|---|---|---|---|
+| **Level 1: Understand** | Class 6 and 7 | Explain what a chatbot is, ask it a clear question and stay safe. | The teacher or a parent types. Students watch, suggest and discuss. |
+| **Level 2: Use** | Class 8 and 9 | Write a good prompt, check the answer and use AI for learning without copying. | Students who meet the app's age rule use it with permission. Others work in a group with the teacher. |
+
+Each guide fits one or two class periods. Teach them in order.
+
+## Level 1: Understand (Class 6 and 7)
+
+| Guide | What it is about | PDF |
 |---|---|---|
-| **[Mathematics](Mathematics.md)** | Numbers, algebra, geometry and data, explained simply. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Mathematics_Reference.pdf) |
-| **[Science](Science.md)** | Physics, chemistry and biology through things you can see. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Science_Reference.pdf) |
-| **[Social Science](Social_Science.md)** | History, geography, civics and economics without the boredom. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Social_Science_Reference.pdf) |
-| **[English](English.md)** | Read more, write clearly and speak with confidence. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/English_Reference.pdf) |
-| **[Computer Basics](Computer_Basics.md)** | Use a computer well for school and for life. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Computer_Basics_Reference.pdf) |
-| **[Coding for Beginners](Coding_for_Beginners.md)** | Make games, stories and small programs of your own. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Coding_for_Beginners_Reference.pdf) |
-| **[AI Basics](AI_Basics.md)** | What AI is, what it gets wrong and how to use it wisely. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/AI_Basics_Reference.pdf) |
-| **[Online Safety](Online_Safety.md)** | Stay safe, kind and private online. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Online_Safety_Reference.pdf) |
+| **[What Is a Chatbot?](What_Is_a_Chatbot.md)** | How a computer can write back to you, and why it is not a person. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/What_Is_a_Chatbot_Guide.pdf) |
+| **[Stay Safe with AI](Stay_Safe_with_AI.md)** | What never to type, and when to stop and ask a grown-up. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Stay_Safe_with_AI_Guide.pdf) |
+| **[Talking to AI](Talking_to_AI.md)** | Ask clearly and get a better answer. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Talking_to_AI_Guide.pdf) |
+
+## Level 2: Use (Class 8 and 9)
+
+| Guide | What it is about | PDF |
+|---|---|---|
+| **[Better Prompts](Better_Prompts.md)** | Four parts that turn an average answer into a useful one. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Better_Prompts_Guide.pdf) |
+| **[Spot AI Mistakes](Spot_AI_Mistakes.md)** | AI can sound sure and still be wrong. Learn to catch it. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Spot_AI_Mistakes_Guide.pdf) |
+| **[Learn with AI, Honestly](Learn_with_AI_Honestly.md)** | Use AI as a coach, not as someone who does your homework. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Learn_with_AI_Honestly_Guide.pdf) |
+| **[Create with AI](Create_with_AI.md)** | Stories, posters, quizzes and games, with your ideas in charge. | [Open](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF/blob/main/PDFs/School_Class_6_to_9/Create_with_AI_Guide.pdf) |
+
+> [!IMPORTANT]
+> Most AI chatbots need you to be 13 or older, with a parent's permission until you are 18. Some are only for adults. Rules change, so check the app's own page first.
 
 > [!NOTE]
-> These pages are for reference only. There are no tasks to post and nothing to submit. If you are under 18, ask a parent or teacher before you create an account on any website.
+> These guides are for reference. There is nothing to post and nothing to submit. Never type private details into an AI.
 
-> [!TIP]
-> NCERT has brought in new books for Classes 6 to 9. Use the newest edition from the official site, because older copies no longer match.
+**Next:** [Work with AI: Class 10 to 12](../School_Class_10_to_12/README.md)

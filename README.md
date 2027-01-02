@@ -1,13 +1,13 @@
 <h1 align="center"><a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp" alt="NexLevr Internship Tasks" width="100%"></a></h1>
 
-<p align="center"><strong>4</strong>&nbsp;Course types &nbsp;·&nbsp; <strong>101</strong>&nbsp;Courses &nbsp;·&nbsp; <strong>648</strong>&nbsp;Tasks</p>
+<p align="center"><strong>4</strong>&nbsp;Course types &nbsp;·&nbsp; <strong>96</strong>&nbsp;Courses &nbsp;·&nbsp; <strong>648</strong>&nbsp;Tasks</p>
 
 | Course type | Who it is for | What you get |
 |---|---|---|
 | **[New Era courses](#new-era)** | College students and graduates | 44 courses in newer fields such as AI and cyber security, 352 tasks |
 | **[Traditional courses](#traditional)** | College students and graduates | 37 long-running skills such as Python, AutoCAD and Tally, 296 tasks |
-| **[Class 6 to 9](#class-6-to-9)** | School students | 8 reference guides |
-| **[Class 10 to 12](#class-10-to-12)** | School students | 12 reference guides |
+| **[Class 6 to 9](#class-6-to-9)** | School students | 7 guides on working with AI, Levels 1 and 2 |
+| **[Class 10 to 12](#class-10-to-12)** | School students | 8 guides on working with AI, Levels 3 and 4 |
 
 <p align="center"><a href="https://nexlevr.janeeshp.com/tasks"><strong>Open the official task platform</strong></a></p>
 
@@ -247,53 +247,45 @@
 
 <a name="class-6-to-9"></a>
 
-# Class 6 to 9
+# Work with AI: Class 6 to 9
 
-<p align="center">Reference guides with topics, key facts, free links and study tips. No tasks to submit. <a href="School_Class_6_to_9/README.md"><strong>See them as a list</strong></a></p>
+<p align="center">How AI chatbots work and how to use them well, with prompts to try. Nothing to submit. <a href="School_Class_6_to_9/README.md"><strong>See them as a list</strong></a></p>
 
 <p align="center">
-<a href="School_Class_6_to_9/Mathematics.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-mathematics-dark.svg"><img src="assets/cards/class-6-to-9-mathematics.svg" width="238" alt="Mathematics — Class 6 to 9 — Open Reference"></picture></a>
-<a href="School_Class_6_to_9/Science.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-science-dark.svg"><img src="assets/cards/class-6-to-9-science.svg" width="238" alt="Science — Class 6 to 9 — Open Reference"></picture></a>
-<a href="School_Class_6_to_9/Social_Science.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-social-science-dark.svg"><img src="assets/cards/class-6-to-9-social-science.svg" width="238" alt="Social Science — Class 6 to 9 — Open Reference"></picture></a>
+<a href="School_Class_6_to_9/What_Is_a_Chatbot.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-what-is-a-chatbot-dark.svg"><img src="assets/cards/school-ai-what-is-a-chatbot.svg" width="238" alt="What Is a Chatbot? — Level 1 · Class 6 and 7 — Open Guide"></picture></a>
+<a href="School_Class_6_to_9/Stay_Safe_with_AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-stay-safe-with-ai-dark.svg"><img src="assets/cards/school-ai-stay-safe-with-ai.svg" width="238" alt="Stay Safe with AI — Level 1 · Class 6 and 7 — Open Guide"></picture></a>
+<a href="School_Class_6_to_9/Talking_to_AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-talking-to-ai-dark.svg"><img src="assets/cards/school-ai-talking-to-ai.svg" width="238" alt="Talking to AI — Level 1 · Class 6 and 7 — Open Guide"></picture></a>
 </p>
 
 <p align="center">
-<a href="School_Class_6_to_9/English.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-english-dark.svg"><img src="assets/cards/class-6-to-9-english.svg" width="238" alt="English — Class 6 to 9 — Open Reference"></picture></a>
-<a href="School_Class_6_to_9/Computer_Basics.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-computer-basics-dark.svg"><img src="assets/cards/class-6-to-9-computer-basics.svg" width="238" alt="Computer Basics — Class 6 to 9 — Open Reference"></picture></a>
-<a href="School_Class_6_to_9/Coding_for_Beginners.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-coding-for-beginners-dark.svg"><img src="assets/cards/class-6-to-9-coding-for-beginners.svg" width="238" alt="Coding for Beginners — Class 6 to 9 — Open Reference"></picture></a>
+<a href="School_Class_6_to_9/Better_Prompts.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-better-prompts-dark.svg"><img src="assets/cards/school-ai-better-prompts.svg" width="238" alt="Better Prompts — Level 2 · Class 8 and 9 — Open Guide"></picture></a>
+<a href="School_Class_6_to_9/Spot_AI_Mistakes.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-spot-ai-mistakes-dark.svg"><img src="assets/cards/school-ai-spot-ai-mistakes.svg" width="238" alt="Spot AI Mistakes — Level 2 · Class 8 and 9 — Open Guide"></picture></a>
+<a href="School_Class_6_to_9/Learn_with_AI_Honestly.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-learn-with-ai-honestly-dark.svg"><img src="assets/cards/school-ai-learn-with-ai-honestly.svg" width="238" alt="Learn with AI, Honestly — Level 2 · Class 8 and 9 — Open Guide"></picture></a>
 </p>
 
 <p align="center">
-<a href="School_Class_6_to_9/AI_Basics.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-ai-basics-dark.svg"><img src="assets/cards/class-6-to-9-ai-basics.svg" width="238" alt="AI Basics — Class 6 to 9 — Open Reference"></picture></a>
-<a href="School_Class_6_to_9/Online_Safety.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-6-to-9-online-safety-dark.svg"><img src="assets/cards/class-6-to-9-online-safety.svg" width="238" alt="Online Safety — Class 6 to 9 — Open Reference"></picture></a>
+<a href="School_Class_6_to_9/Create_with_AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-create-with-ai-dark.svg"><img src="assets/cards/school-ai-create-with-ai.svg" width="238" alt="Create with AI — Level 2 · Class 8 and 9 — Open Guide"></picture></a>
 </p>
 
 <a name="class-10-to-12"></a>
 
-# Class 10 to 12
+# Work with AI: Class 10 to 12
 
-<p align="center">Reference guides with topics, key facts, free links and study tips. No tasks to submit. <a href="School_Class_10_to_12/README.md"><strong>See them as a list</strong></a></p>
+<p align="center">How AI chatbots work and how to use them well, with prompts to try. Nothing to submit. <a href="School_Class_10_to_12/README.md"><strong>See them as a list</strong></a></p>
 
 <p align="center">
-<a href="School_Class_10_to_12/Class_10_Science.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-class-10-science-dark.svg"><img src="assets/cards/class-10-to-12-class-10-science.svg" width="238" alt="Class 10 Science — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Class_10_Social_Science.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-class-10-social-science-dark.svg"><img src="assets/cards/class-10-to-12-class-10-social-science.svg" width="238" alt="Class 10 Social Science — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Mathematics.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-mathematics-dark.svg"><img src="assets/cards/class-10-to-12-mathematics.svg" width="238" alt="Mathematics — Class 10 to 12 — Open Reference"></picture></a>
+<a href="School_Class_10_to_12/How_LLMs_Work.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-how-llms-work-dark.svg"><img src="assets/cards/school-ai-how-llms-work.svg" width="238" alt="How LLMs Work — Level 3 · Class 10 — Open Guide"></picture></a>
+<a href="School_Class_10_to_12/Prompt_Recipes.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-prompt-recipes-dark.svg"><img src="assets/cards/school-ai-prompt-recipes.svg" width="238" alt="Prompt Recipes — Level 3 · Class 10 — Open Guide"></picture></a>
+<a href="School_Class_10_to_12/Study_and_Revise_with_AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-study-and-revise-with-ai-dark.svg"><img src="assets/cards/school-ai-study-and-revise-with-ai.svg" width="238" alt="Study and Revise with AI — Level 3 · Class 10 — Open Guide"></picture></a>
 </p>
 
 <p align="center">
-<a href="School_Class_10_to_12/Physics.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-physics-dark.svg"><img src="assets/cards/class-10-to-12-physics.svg" width="238" alt="Physics — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Chemistry.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-chemistry-dark.svg"><img src="assets/cards/class-10-to-12-chemistry.svg" width="238" alt="Chemistry — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Biology.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-biology-dark.svg"><img src="assets/cards/class-10-to-12-biology.svg" width="238" alt="Biology — Class 10 to 12 — Open Reference"></picture></a>
+<a href="School_Class_10_to_12/Research_and_Fact_Check.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-research-and-fact-check-dark.svg"><img src="assets/cards/school-ai-research-and-fact-check.svg" width="238" alt="Research and Fact-Check — Level 3 · Class 10 — Open Guide"></picture></a>
+<a href="School_Class_10_to_12/Code_with_AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-code-with-ai-dark.svg"><img src="assets/cards/school-ai-code-with-ai.svg" width="238" alt="Code with AI — Level 4 · Class 11 and 12 — Open Guide"></picture></a>
+<a href="School_Class_10_to_12/Build_Your_First_Chatbot.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-build-your-first-chatbot-dark.svg"><img src="assets/cards/school-ai-build-your-first-chatbot.svg" width="238" alt="Build Your First Chatbot — Level 4 · Class 11 and 12 — Open Guide"></picture></a>
 </p>
 
 <p align="center">
-<a href="School_Class_10_to_12/Computer_Science.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-computer-science-dark.svg"><img src="assets/cards/class-10-to-12-computer-science.svg" width="238" alt="Computer Science — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Accountancy_and_Business_Studies.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-accountancy-business-studies-dark.svg"><img src="assets/cards/class-10-to-12-accountancy-business-studies.svg" width="238" alt="Accountancy &amp; Business Studies — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Economics.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-economics-dark.svg"><img src="assets/cards/class-10-to-12-economics.svg" width="238" alt="Economics — Class 10 to 12 — Open Reference"></picture></a>
-</p>
-
-<p align="center">
-<a href="School_Class_10_to_12/English.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-english-dark.svg"><img src="assets/cards/class-10-to-12-english.svg" width="238" alt="English — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Board_and_Entrance_Exam_Prep.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-board-entrance-exam-prep-dark.svg"><img src="assets/cards/class-10-to-12-board-entrance-exam-prep.svg" width="238" alt="Board &amp; Entrance Exam Prep — Class 10 to 12 — Open Reference"></picture></a>
-<a href="School_Class_10_to_12/Careers_After_Class_12.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/class-10-to-12-careers-after-class-12-dark.svg"><img src="assets/cards/class-10-to-12-careers-after-class-12.svg" width="238" alt="Careers After Class 12 — Class 10 to 12 — Open Reference"></picture></a>
+<a href="School_Class_10_to_12/AI_with_Your_Own_Notes.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-ai-with-your-own-notes-dark.svg"><img src="assets/cards/school-ai-ai-with-your-own-notes.svg" width="238" alt="AI with Your Own Notes — Level 4 · Class 11 and 12 — Open Guide"></picture></a>
+<a href="School_Class_10_to_12/Fair_and_Responsible_AI.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/school-ai-fair-and-responsible-ai-dark.svg"><img src="assets/cards/school-ai-fair-and-responsible-ai.svg" width="238" alt="Fair and Responsible AI — Level 4 · Class 11 and 12 — Open Guide"></picture></a>
 </p>
